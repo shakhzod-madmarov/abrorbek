@@ -1,6 +1,6 @@
 import { ClinicLocationMap } from "../components/ClinicLocationMap";
 import { InlineBookingSection } from "../components/InlineBookingSection";
-import { InstagramIcon, MapPinIcon, PhoneIcon, TelegramIcon } from "../components/MedicalIcons";
+import { ClockIcon, InstagramIcon, MapPinIcon, PhoneIcon, TelegramIcon } from "../components/MedicalIcons";
 import { PageHeader } from "../components/PageHeader";
 import { Seo } from "../components/Seo";
 import { DOCTOR } from "../constants/doctor";
@@ -37,10 +37,16 @@ export const Contact = () => {
     { label: "Telegram", value: telegramHandle, href: telegram, Icon: TelegramIcon, external: true },
     { label: "Instagram", value: instagramHandle, href: instagram, Icon: InstagramIcon, external: true },
     {
-      label: t({ uz: "Qabul shahri", ru: "Город приёма", en: "Practice city" }),
-      value: t({ uz: "Toshkent shahri", ru: "г. Ташкент", en: "Tashkent City" }),
+      label: t({ uz: "Manzil", ru: "Адрес", en: "Location" }),
+      value: t(DOCTOR.addressParts.streetAddress),
       href: "#manzil",
       Icon: MapPinIcon,
+    },
+    {
+      label: t({ uz: "Ish vaqti", ru: "График", en: "Hours" }),
+      value: t({ uz: "Du–Sha • 09:00–20:00", ru: "Пн–Сб • 09:00–20:00", en: "Mon–Sat • 09:00–20:00" }),
+      href: "#manzil",
+      Icon: ClockIcon,
     },
   ];
 
@@ -59,12 +65,12 @@ export const Contact = () => {
         breadcrumbs={breadcrumbs}
         title={t({ uz: "Aloqa va qabul manzillari", ru: "Контакты и адреса приёма", en: "Contact & practice locations" })}
         lead={t({
-          uz: "Toshkent shahrida qabulga yozilish uchun qo'ng'iroq qiling yoki Telegramga yozing — aniq klinika manzili tasdiqlashda yuboriladi.",
-          ru: "Позвоните или напишите в Telegram для записи на приём в Ташкенте — точный адрес клиники сообщим при подтверждении.",
-          en: "Call or message via Telegram to schedule your visit in Tashkent — exact clinic address is shared upon confirmation.",
+          uz: "Toshkent shahri, Farhod ko'chasida qabulga yozilish uchun qo'ng'iroq qiling yoki Telegramga yozing.",
+          ru: "Позвоните или напишите в Telegram для записи на приём на ул. Фархадской в Ташкенте.",
+          en: "Call or message via Telegram to schedule your visit on Farkhad street in Tashkent.",
         })}
       >
-        <ul className="mt-8 grid gap-4 min-[560px]:grid-cols-2 xl:grid-cols-4">
+        <ul className="mt-8 grid gap-4 min-[560px]:grid-cols-2 lg:grid-cols-3">
           {channels.map(({ label, value, href, Icon, external }) => (
             <li key={label}>
               <a

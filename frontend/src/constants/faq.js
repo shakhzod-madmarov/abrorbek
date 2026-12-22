@@ -7,9 +7,9 @@ export const CLINIC_FAQS = [
       en: "Where does Dr. Abrorbek Usarov practice in Tashkent City?",
     },
     answer: {
-      uz: "Dr. Abrorbek Usarov Toshkent shahrida qabul qiladi (barcha tumanlardan keluvchi bemorlar uchun). Aniq klinika manzili saytga tez orada joylanadi, hozircha esa qabulga yozilganingizda Telegram (@Aura_smile_uz) yoki telefon (+998 95 338 99 88) orqali yuboriladi.",
-      ru: "Доктор Аброрбек Усаров ведёт приём в городе Ташкенте. Точный адрес клиники скоро появится на сайте, а пока его отправляют сразу после записи по телефону +998 95 338 99 88 или в Telegram (@Aura_smile_uz).",
-      en: "Dr. Abrorbek Usarov sees patients across Tashkent City. The exact street address will be published on the website shortly and is sent immediately upon confirmation via Telegram (@Aura_smile_uz) or phone.",
+      uz: "Dr. Abrorbek Usarov Toshkent shahri, Farhod ko'chasida (Chilonzor / Uchtepa hududi) qabul qiladi. Aniq mo'ljal va bino raqami saytga tez orada qo'shiladi; hozircha qabulga yozilganingizda Telegram (@Aura_smile_uz) yoki +998 (97) 646-93-03 orqali yuboriladi.",
+      ru: "Доктор Аброрбек Усаров ведёт приём в Ташкенте на улице Фархадской (Чиланзар / Учтепа). Точный ориентир отправляется при записи в Telegram (@Aura_smile_uz) или по телефону +998 (97) 646-93-03.",
+      en: "Dr. Abrorbek Usarov practices on Farkhad street in Tashkent (Chilonzor / Uchtepa area). Exact landmark directions are sent upon confirmation via Telegram (@Aura_smile_uz) or +998 (97) 646-93-03.",
     },
   },
   {
@@ -124,9 +124,9 @@ export const CLINIC_FAQS = [
       en: "How do I book an appointment in Tashkent?",
     },
     answer: {
-      uz: "Saytdagi qabul formasida xizmat, kun va vaqtni tanlang — tayyor so'rovni Telegram (@Aura_smile_uz) ga yuborishingiz yoki +998 (95) 338-99-88 raqamiga qo'ng'iroq qilishingiz mumkin.",
-      ru: "Выберите услугу, день и время в форме на сайте и отправьте заявку в Telegram (@Aura_smile_uz) или позвоните по телефону +998 (95) 338-99-88.",
-      en: "Choose your treatment, day, and time via our booking form to send your request on Telegram (@Aura_smile_uz), or call +998 (95) 338-99-88.",
+      uz: "Saytdagi qabul formasida xizmat, kun va vaqtni tanlang — tayyor so'rovni Telegram (@Aura_smile_uz) ga yuborishingiz yoki +998 (97) 646-93-03 / +998 (95) 338-99-88 raqamlariga qo'ng'iroq qilishingiz mumkin.",
+      ru: "Выберите услугу, день и время в форме на сайте и отправьте заявку в Telegram (@Aura_smile_uz) или позвоните по номерам +998 (97) 646-93-03 / +998 (95) 338-99-88.",
+      en: "Choose your treatment, day, and time via our booking form to send your request on Telegram (@Aura_smile_uz), or call +998 (97) 646-93-03 / +998 (95) 338-99-88.",
     },
   },
 ];

@@ -37,9 +37,9 @@ export const LazyYandexMap = ({ heightClass = "h-full w-full", compact = false }
           <p className="font-display text-sm font-bold sm:text-base">{t(DOCTOR.addressParts.streetAddress)}</p>
           <p className={`max-w-xs text-xs leading-relaxed ${compact ? "text-[#A9BED3]" : "text-brand-steel"}`}>
             {t({
-              uz: "Aniq klinika manzili tez orada qo'shiladi; yozilganda operator yuboradi.",
-              ru: "Точный адрес клиники скоро появится на карте и отправляется при записи.",
-              en: "Exact street pin will be updated soon and is shared directly when booking.",
+              uz: "Chilonzor / Uchtepa hududi — aniq mo'ljal va vaqt yozilganda operator yuboradi.",
+              ru: "Район Чиланзар / Учтепа — точный ориентир отправляется при записи.",
+              en: "Chilonzor / Uchtepa area — exact landmark is shared upon booking.",
             })}
           </p>
           <button

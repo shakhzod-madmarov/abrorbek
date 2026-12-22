@@ -4,11 +4,11 @@ import { useLanguage } from "../context/LanguageContext";
 import { LazyYandexMap } from "./LazyYandexMap";
 
 const LABELS = {
-  title: { uz: "Qabul manzili — Toshkent shahri", ru: "Адрес приёма — город Ташкент", en: "Practice location — Tashkent City" },
-  tashkent: { uz: "Manzil va tartib", ru: "Город и адрес", en: "Location & details" },
+  title: { uz: "Qabul manzili — Toshkent, Farhod ko'chasi", ru: "Адрес приёма — Ташкент, ул. Фархадская", en: "Practice location — Farkhad street, Tashkent" },
+  tashkent: { uz: "Manzil va hudud", ru: "Адрес и ориентир", en: "Street & area" },
   districts: { uz: "Qulay qatnov hududlari", ru: "Удобный приём из районов", en: "Serving all Tashkent districts" },
   hours: { uz: "Ish tartibi", ru: "График приёма", en: "Hours" },
-  yandexMap: { uz: "Toshkent (Yandex Xarita)", ru: "Ташкент на Яндекс Картах", en: "Tashkent on Yandex Maps" },
+  yandexMap: { uz: "Farhod ko'chasi (Yandex Xarita)", ru: "Ул. Фархадская на Яндекс Картах", en: "Farkhad St on Yandex Maps" },
   googleMap: { uz: "Google Maps", ru: "Google Maps", en: "Google Maps" },
 };
 
@@ -41,7 +41,7 @@ export const ClinicLocationMap = () => {
                   </span>
                 </Row>
                 <Row label={t(LABELS.hours)}>
-                  <time dateTime="Mo-Sa 09:00-19:00">{t(DOCTOR.hours.schedule)}</time>
+                  <time dateTime="Mo-Sa 09:00-20:00">{t(DOCTOR.hours.schedule)}</time>
                 </Row>
               </dl>
             </address>

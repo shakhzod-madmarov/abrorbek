@@ -1,5 +1,5 @@
 export const BOOKING_CITIES = [
-  { id: "tashkent", label: { uz: "Toshkent shahri (aniq manzil tasdiqlanadi)", ru: "г. Ташкент (точный адрес уточняется при записи)", en: "Tashkent City (exact address shared on booking)" } },
+  { id: "tashkent", label: { uz: "Toshkent, Farhod ko'chasi (Chilonzor / Uchtepa)", ru: "Ташкент, ул. Фархадская (Чиланзар / Учтепа)", en: "Farkhad street, Tashkent (Chilonzor / Uchtepa)" } },
 ];
 
 export const BOOKING_UI = {
@@ -83,9 +83,9 @@ export const BOOKING_UI = {
       en: "Request prepared — confirm via Telegram",
     },
     text: {
-      uz: "Tayyor so‘rov matnini nusxalab Telegram (@Aura_smile_uz) ga yuboring yoki +998 (95) 338-99-88 raqamiga qo‘ng‘iroq qiling.",
-      ru: "Скопируйте текст заявки в Telegram (@Aura_smile_uz) или позвоните по номеру +998 (95) 338-99-88.",
-      en: "Copy your prepared request to Telegram (@Aura_smile_uz) or call +998 (95) 338-99-88 directly.",
+      uz: "Tayyor so‘rov matnini nusxalab Telegram (@Aura_smile_uz) ga yuboring yoki +998 (97) 646-93-03 raqamiga qo‘ng‘iroq qiling.",
+      ru: "Скопируйте текст заявки в Telegram (@Aura_smile_uz) или позвоните по номеру +998 (97) 646-93-03.",
+      en: "Copy your prepared request to Telegram (@Aura_smile_uz) or call +998 (97) 646-93-03 directly.",
     },
     copyBtn: { uz: "Matnni nusxalash", ru: "Скопировать текст", en: "Copy summary" },
     copiedBtn: { uz: "Nusxalandi!", ru: "Скопировано!", en: "Copied!" },

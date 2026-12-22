@@ -25,14 +25,14 @@ export const PAGE_SEO = {
       en: "Dr. Abrorbek Usarov | Prosthodontist & Orthodontist in Tashkent",
     },
     description: {
-      uz: "Toshkentda ortoped-ortodont Abrorbek Usarov (8+ yil, EMU Magistr). Breket, elayner, vinir, sirkon, implant va restavratsiya. +998 95 338 99 88.",
-      ru: "Ортопед-ортодонт в Ташкенте Аброрбек Усаров (ТГСИ, магистр EMU, 8+ лет). Брекеты, элайнеры, виниры, цирконий, импланты. +998 95 338 99 88.",
-      en: "Tashkent orthodontist & prosthodontist Dr. Abrorbek Usarov (8+ yrs, EMU Master's). Braces, aligners, veneers, zirconia & implants. +998 95 338 99 88.",
+      uz: "Toshkentda ortoped-ortodont Abrorbek Usarov (8+ yil, EMU Magistr). Breket, elayner, vinir, sirkon, implant va restavratsiya. +998 97 646 93 03.",
+      ru: "Ортопед-ортодонт в Ташкенте Аброрбек Усаров (ТГСИ, магистр EMU, 8+ лет). Брекеты, элайнеры, виниры, цирконий, импланты. +998 97 646 93 03.",
+      en: "Tashkent orthodontist & prosthodontist Dr. Abrorbek Usarov (8+ yrs, EMU Master's). Braces, aligners, veneers, zirconia & implants. +998 97 646 93 03.",
     },
     keywords: {
-      uz: "Toshkentda ortodont, Toshkentda ortoped stomatolog, yaxshi stomatolog Toshkent, breket Toshkent, breket qo'yish narxi Toshkent, elayner Toshkent, vinir Toshkent, sirkon toj Toshkent, metallokeramika Toshkent, implant Toshkent, tish restavratsiyasi Toshkent, Dr. Abrorbek Usarov, Aura Smile Toshkent, тиш шифокори Тошкент, брекет қўйиш Тошкент, винир Тошкент, имплант Тошкент",
-      ru: "ортодонт Ташкент, стоматолог ортопед Ташкент, хороший стоматолог в Ташкенте, брекеты Ташкент цены, элайнеры Ташкент, виниры Ташкент, циркониевые коронки Ташкент, металлокерамика Ташкент, имплантация зубов Ташкент, реставрация зубов Ташкент, Аброрбек Усаров, Aura Smile Ташкент",
-      en: "orthodontist Tashkent, prosthodontist Tashkent, best dentist Tashkent, braces Tashkent, clear aligners Tashkent, porcelain veneers Uzbekistan, zirconia crowns Tashkent, dental implants Tashkent, Dr. Abrorbek Usarov",
+      uz: "Stomatolog Abrorbek, Toshkentda ortodont, Toshkentda ortoped stomatolog, Farhod ko'chasi stomatologiya, Chilonzor stomatolog, breket Toshkent, elayner Toshkent, vinir Toshkent, sirkon toj Toshkent, implant Toshkent, Dr. Abrorbek Usarov, тиш шифокори Тошкент, Фарҳод кўчаси стоматология",
+      ru: "Stomatolog Abrorbek, ортодонт Ташкент, стоматолог ортопед Ташкент, стоматология Фархадская Чиланзар, брекеты Ташкент цены, элайнеры Ташкент, виниры Ташкент, циркониевые коронки Ташкент, имплантация зубов Ташкент, Аброрбек Усаров",
+      en: "Stomatolog Abrorbek, orthodontist Tashkent, prosthodontist Tashkent, Farkhad street dentist Tashkent, braces Tashkent, clear aligners Tashkent, porcelain veneers Uzbekistan, zirconia crowns Tashkent, dental implants Tashkent, Dr. Abrorbek Usarov",
     },
   },
   "/shifokor": {
@@ -93,14 +93,14 @@ export const PAGE_SEO = {
       en: "Contact & Location — Tashkent | Dr. Abrorbek Usarov",
     },
     description: {
-      uz: "Toshkentda Dr. Abrorbek Usarov qabuliga yozilish: +998 (95) 338-99-88, Telegram @Aura_smile_uz, Instagram @dr_abrorbek_usarov.",
-      ru: "Контакты ортопеда-ортодонта Аброрбека Усарова в Ташкенте: +998 (95) 338-99-88, Telegram @Aura_smile_uz, Instagram @dr_abrorbek_usarov.",
-      en: "Contact Dr. Abrorbek Usarov in Tashkent: +998 (95) 338-99-88, Telegram @Aura_smile_uz, Instagram @dr_abrorbek_usarov.",
+      uz: "Toshkentda Stomatolog Abrorbek Usarov qabuliga yozilish: +998 (97) 646-93-03, Farhod ko'chasi, Telegram @Aura_smile_uz.",
+      ru: "Контакты ортопеда-ортодонта Аброрбека Усарова в Ташкенте: +998 (97) 646-93-03, ул. Фархадская, Telegram @Aura_smile_uz.",
+      en: "Contact Dr. Abrorbek Usarov in Tashkent: +998 (97) 646-93-03, Farkhad street, Telegram @Aura_smile_uz.",
     },
     keywords: {
-      uz: "stomatolog telefon Toshkent, +998 95 338 99 88, Aura_smile_uz telegram, dr_abrorbek_usarov instagram, Toshkent stomatolog manzil",
-      ru: "телефон стоматолога Ташкент, +998 95 338 99 88, Aura_smile_uz телеграм, запись Ташкент",
-      en: "dentist phone Tashkent, Dr. Abrorbek Usarov contact, Aura_smile_uz telegram",
+      uz: "Stomatolog Abrorbek telefon, +998 97 646 93 03, +998 95 338 99 88, Farhod ko'chasi stomatolog, Aura_smile_uz telegram",
+      ru: "Stomatolog Abrorbek телефон, +998 97 646 93 03, +998 95 338 99 88, Фархадская стоматология, запись Ташкент",
+      en: "Stomatolog Abrorbek phone Tashkent, Farkhad street dentist, +998 97 646 93 03, Aura_smile_uz telegram",
     },
   },
   "/qabul": {
@@ -110,9 +110,9 @@ export const PAGE_SEO = {
       en: "Book Dental Consultation in Tashkent | Dr. Abrorbek Usarov",
     },
     description: {
-      uz: "Toshkent shahrida Dr. Abrorbek Usarov qabuliga onlayn yoziling: breket, elayner, vinir, sirkon, implant yoki restavratsiya. +998 (95) 338-99-88.",
-      ru: "Онлайн-запись к ортопеду-ортодонту Аброрбеку Усарову в Ташкенте: брекеты, элайнеры, виниры, коронки, имплантация и реставрация.",
-      en: "Book an appointment online with Dr. Abrorbek Usarov in Tashkent for braces, aligners, veneers, crowns, implants, or restoration.",
+      uz: "Toshkent, Farhod ko'chasida Dr. Abrorbek Usarov qabuliga onlayn yoziling: breket, elayner, vinir, sirkon, implant. +998 (97) 646-93-03.",
+      ru: "Онлайн-запись к ортопеду-ортодонту Аброрбеку Усарову в Ташкенте (ул. Фархадская): брекеты, элайнеры, виниры, имплантация. +998 97 646-93-03.",
+      en: "Book an appointment online with Dr. Abrorbek Usarov on Farkhad street in Tashkent for braces, aligners, veneers, crowns, or implants.",
     },
     keywords: {
       uz: "stomatologga yozilish Toshkent, ortodont qabuli Toshkent, Dr. Abrorbek onlayn navbat, tish shifokoriga yozilish",

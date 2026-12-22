@@ -175,14 +175,14 @@ def build_og_card(crest_d: str):
     draw.text((158, 54), "DR. ABRORBEK USAROV", font=f_brand, fill="#FFFFFF")
     draw.text((158, 94), "ORTOPED  •  ORTODONT  •  EMU MAGISTR", font=f_sub, fill="#5BC0BE")
 
-    draw.text((58, 174), "TOSHKENT  •  AURA SMILE  •  8+ YIL TAJRIBA", font=f_kicker, fill="#87D6D4")
+    draw.text((58, 174), "TOSHKENT  •  FARHOD KO'CHASI  •  8+ YIL", font=f_kicker, fill="#87D6D4")
     draw.text((58, 222), "Toshkentda ortoped", font=f_h1, fill="#FFFFFF")
     draw.text((58, 282), "va ortodont stomatolog", font=f_h1, fill="#5BC0BE")
     draw.text((58, 366), "Yevropa va Yaponiya standartlari asosida davolash", font=f_desc, fill="#CBD8E6")
     draw.text((58, 430), "Breket  •  Elayner  •  Vinir  •  Sirkon  •  Implant  •  Restavratsiya", font=f_svc, fill="#FFFFFF")
 
     draw.rounded_rectangle([(58, 504), (600, 568)], radius=32, fill="#5BC0BE")
-    draw.text((88, 524), "+998 (95) 338-99-88   •   dr-abrorbek.uz", font=f_pill, fill="#0B132B")
+    draw.text((88, 524), "+998 (97) 646-93-03   •   dr-abrorbek.uz", font=f_pill, fill="#0B132B")
 
     if os.path.exists(PORTRAIT_PATH):
         px, py, pw, ph = 720, 52, 424, 526

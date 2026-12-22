@@ -18,6 +18,7 @@ export const DOCTOR = {
   domain: "dr-abrorbek.uz",
   siteUrl: "https://dr-abrorbek.uz",
   alternateNames: [
+    "Stomatolog Abrorbek",
     "Dr. Abrorbek Usarov",
     "Abrorbek Usarov Baxtiyor o'g'li",
     "Dr. Abrorbek Usarov Toshkent",
@@ -86,11 +87,18 @@ export const DOCTOR = {
   },
   phones: [
     {
+      display: "+998 (97) 646-93-03",
+      href: "tel:+998976469303",
+      raw: "+998976469303",
+      primary: true,
+      label: { uz: "Qabul telefoni (asosiy)", ru: "Основной телефон", en: "Direct phone" },
+    },
+    {
       display: "+998 (95) 338-99-88",
       href: "tel:+998953389988",
       raw: "+998953389988",
-      primary: true,
-      label: { uz: "Qabulga yozilish telefoni", ru: "Телефон для записи", en: "Appointment phone" },
+      primary: false,
+      label: { uz: "Qo'shimcha raqam", ru: "Дополнительный номер", en: "Reception phone" },
     },
   ],
   social: {
@@ -102,23 +110,23 @@ export const DOCTOR = {
   cities: [
     {
       id: "tashkent",
-      name: { uz: "Toshkent shahri — Qabul", ru: "г. Ташкент — Приём", en: "Tashkent City — Practice" },
+      name: { uz: "Toshkent shahri, Farhod ko'chasi", ru: "г. Ташкент, ул. Фархадская", en: "Farkhad street, Tashkent" },
       detail: {
-        uz: "Toshkent shahrida qabul (aniq ko'cha va mo'ljal saytda tez orada yangilanadi; hozircha yozilishda operator yuboradi)",
-        ru: "Приём в городе Ташкенте (точный адрес и ориентир будут добавлены на сайт в ближайшее время и отправляются при записи)",
-        en: "Clinic appointments in Tashkent City (exact street address will be posted shortly and is shared immediately upon booking)",
+        uz: "Toshkent shahri, Farhod ko'chasi (Chilonzor / Uchtepa hududi — aniq mo'ljal qabulga yozilganda yuboriladi)",
+        ru: "г. Ташкент, ул. Фархадская (Чиланзар / Учтепа — точный ориентир отправляется при записи)",
+        en: "Farkhad street, Tashkent (Chilonzor / Uchtepa area — exact landmark shared upon booking)",
       },
     },
   ],
   tashkentDistricts: [
     "Chilonzor",
+    "Uchtepa",
+    "Yakkasaroy",
+    "Shayxontohur",
     "Yunusobod",
     "Mirzo Ulug'bek",
-    "Shayxontohur",
-    "Yakkasaroy",
     "Mirobod",
     "Olmazor",
-    "Uchtepa",
     "Yashnobod",
     "Sergeli",
     "Bektemir",
@@ -126,9 +134,9 @@ export const DOCTOR = {
   ],
   addressParts: {
     streetAddress: {
-      uz: "Toshkent shahri",
-      ru: "г. Ташкент",
-      en: "Tashkent City",
+      uz: "Farhod ko'chasi, Toshkent",
+      ru: "ул. Фархадская, Ташкент",
+      en: "Farkhad street, Tashkent",
     },
     locality: { uz: "Toshkent", ru: "Ташкент", en: "Tashkent" },
     region: { uz: "Toshkent shahri", ru: "г. Ташкент", en: "Tashkent City" },
@@ -136,27 +144,27 @@ export const DOCTOR = {
     country: "UZ",
   },
   address: {
-    uz: "Toshkent shahri (aniq manzil qabulga yozilganda yuboriladi)",
-    ru: "г. Ташкент (точный адрес высылается при записи)",
-    en: "Tashkent City (exact street address shared on booking)",
+    uz: "Toshkent shahri, Farhod ko'chasi (Chilonzor / Uchtepa)",
+    ru: "г. Ташкент, ул. Фархадская (Чиланзар / Учтепа)",
+    en: "Farkhad street, Tashkent (Chilonzor / Uchtepa)",
   },
   languagesSpoken: { uz: "o'zbek, rus", ru: "узбекский, русский", en: "Uzbek, Russian" },
   hours: {
-    badge: { uz: "Toshkentda har kuni qabul", ru: "Приём в Ташкенте по записи", en: "Tashkent appointments" },
+    badge: { uz: "Har kuni 09:00–20:00 (yozilish orqali)", ru: "Приём 09:00–20:00 по записи", en: "Appointments 09:00–20:00" },
     schedule: {
-      uz: "Dushanba–Shanba, 09:00–19:00 (Toshkent, oldindan yozilish orqali)",
-      ru: "Пн–Сб, 09:00–19:00 (Ташкент, по предварительной записи)",
-      en: "Mon–Sat, 09:00–19:00 (Tashkent, by appointment)",
+      uz: "Dushanba–Shanba, 09:00–20:00 (Toshkent, Farhod ko'chasi)",
+      ru: "Пн–Сб, 09:00–20:00 (Ташкент, ул. Фархадская)",
+      en: "Mon–Sat, 09:00–20:00 (Farkhad street, Tashkent)",
     },
   },
   geo: {
-    lat: 41.299496,
-    lng: 69.240073,
+    lat: 41.288084,
+    lng: 69.183626,
   },
   maps: {
-    yandexCityUrl: "https://yandex.uz/maps/10335/tashkent/",
-    googleMapsCityUrl: "https://maps.google.com/?q=Tashkent,Uzbekistan",
-    yandexWidgetSrc: "https://yandex.uz/map-widget/v1/?ll=69.240073%2C41.299496&z=11",
+    yandexCityUrl: "https://yandex.uz/maps/10335/tashkent/?text=Farhod%20ko%27chasi%2C%20Toshkent",
+    googleMapsCityUrl: "https://maps.google.com/?q=Farkhad+street,+Tashkent",
+    yandexWidgetSrc: "https://yandex.uz/map-widget/v1/?ll=69.183626%2C41.288084&z=14&pt=69.183626,41.288084,pm2blm",
   },
   features: {
     uz: [

@@ -88,7 +88,7 @@ export const buildDentistSchemaGraph = ({
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
     opens: "09:00",
-    closes: "19:00",
+    closes: "20:00",
   };
 
   const dentistEntity = {
@@ -112,7 +112,7 @@ export const buildDentistSchemaGraph = ({
     currenciesAccepted: "UZS",
     paymentAccepted: "Cash, Uzcard, Humo, Visa, Mastercard",
     isAcceptingNewPatients: true,
-    openingHours: "Mo-Sa 09:00-19:00",
+    openingHours: "Mo-Sa 09:00-20:00",
     openingHoursSpecification: [openingHours],
     founder: { "@id": personEntity["@id"] },
     employee: { "@id": personEntity["@id"] },

@@ -15,7 +15,7 @@ const API_URL = (import.meta.env?.VITE_MEDINSON_API_URL || "").trim().replace(/\
 const SITE_ID = (import.meta.env?.VITE_MEDINSON_SITE_ID || "").trim();
 const IS_CONFIGURED = Boolean(API_URL && SITE_ID);
 
-const FALLBACK_HOURS = ["09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"];
+const FALLBACK_HOURS = ["09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00"];
 
 const endpoint = (path) => `${API_URL}/api/public/booking/${path}?site=${encodeURIComponent(SITE_ID)}`;
 

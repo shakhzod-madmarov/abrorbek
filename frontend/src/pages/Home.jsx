@@ -124,7 +124,7 @@ export const Home = () => {
                 className="inline-flex min-h-11 items-center gap-1.5 text-xs font-semibold text-[#C5E0EA] hover:text-brand-teal hover:underline sm:text-sm"
               >
                 <MapPinIcon className="h-4 w-4 shrink-0 text-brand-teal" />
-                {t({ uz: "Toshkent shahri • Qabul", ru: "г. Ташкент • Приём", en: "Tashkent City • Appointments" })}
+                {t({ uz: "Toshkent, Farhod ko'chasi", ru: "Ташкент, ул. Фархадская", en: "Farkhad street, Tashkent" })}
               </Link>
             </div>
 

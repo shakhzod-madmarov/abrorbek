@@ -14,7 +14,7 @@ export const PROBLEMS = [
       "Crooked teeth alignment in Tashkent | Dr. Abrorbek"
     ),
     description: L(
-      "Qiyshiq yoki zich tishlarni Toshkentda breket va elaynerlar bilan og'riqsiz to'g'rilash. Dr. Abrorbek Usarov, +998 95 338 99 88.",
+      "Qiyshiq yoki zich tishlarni Toshkentda breket va elaynerlar bilan og'riqsiz to'g'rilash. Dr. Abrorbek Usarov, +998 97 646 93 03.",
       "Безболезненное выравнивание кривых и скученных зубов в Ташкенте брекетами и элайнерами у доктора Аброрбека Усарова (ТГСИ, магистр EMU).",
       "Gentle correction of crooked or crowded teeth in Tashkent using braces and clear aligners by Dr. Abrorbek Usarov."
     ),
@@ -383,7 +383,7 @@ export const PROBLEMS = [
       "Tooth wear & TMJ care in Tashkent | Dr. Abrorbek"
     ),
     description: L(
-      "Tish yeyilishi, bruksizm va jag' bo'g'imi chirsillashini Toshkentda prikusni tiklash, kapa va sirkon tojlar bilan davolash. +998 95 338 99 88.",
+      "Tish yeyilishi, bruksizm va jag' bo'g'imi chirsillashini Toshkentda prikusni tiklash, kapa va sirkon tojlar bilan davolash. +998 97 646 93 03.",
       "Восстановление высоты прикуса и защита зубов при стираемости, бруксизме и щёлканье челюсти в Ташкенте у ортопеда-ортодонта.",
       "Restoring vertical bite height and protecting teeth from wear, bruxism, and jaw clicking in Tashkent."
     ),
