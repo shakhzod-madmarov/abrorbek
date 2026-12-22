@@ -50,6 +50,10 @@
    - Replacing single or multiple missing teeth without grinding down healthy adjacent teeth (compared to traditional 3-unit bridges), topped with custom zirconia/ceramic crowns balanced to chewing load.
 6. **Aesthetic Tooth Restoration (`/xizmatlar/restavratsiya/`):**
    - Same-day layered European/Japanese composite reconstruction under rubber dam isolation and magnifying loupes for chipped, carious, or worn teeth.
+7. **OSSTEM 3D CBCT & TRG Diagnostics (`/xizmatlar/osstem-3d-rentgen/`):**
+   - 3-in-1 South Korean OSSTEM digital unit combining low-dose 3D Cone Beam CT (CBCT), panoramic OPG, and orthodontic lateral cephalometry (TRG) with ~10-second scans, 50–80 µm resolution, and Metal Artifact Reduction (MAR) for accurate implant bone/nerve mapping and orthodontic angle calculations.
+8. **Zoom 4 Cold-LED Teeth Whitening (`/xizmatlar/zoom-4-oqartirish/`):**
+   - Cold blue `400–505 nm` LED accelerator with adjustable intensity (Low/Medium/High), LiquiDam gingival isolation, and Amorphous Calcium Phosphate (ACP) enamel remineralization gel — lifting intrinsic stains 4–8 shades in a single 45–60 minute visit without overheating pulp.
 
 ## 5. Dental Symptoms Hub — Patient Search Intent ("What, Why, When, How")
 
@@ -70,8 +74,8 @@ Patients searching dental symptoms in Tashkent (in Uzbek Latin, Uzbek Cyrillic, 
 - **How much does dental treatment cost in Tashkent?** Exact fees depend on X-ray findings, complexity, and the selected European or Japanese system. Multiple clear options and exact pricing are presented after the clinical examination before treatment starts.
 - **Who should book with Dr. Abrorbek Usarov?** Teenagers and adults seeking crooked teeth correction (braces/aligners), aesthetic smile makeovers (ceramic veneers/composite restorations), replacement of old dark crowns (zirconia), or missing-tooth prosthetics (implants), with gentle listening and minimal discomfort.
 
-## 7. Complete Localized Route Index (22 base routes × 3 languages = 66 URLs)
+## 7. Complete Localized Route Index (24 base routes × 3 languages = 72 URLs)
 
 - **Static Pages (`/`, `/ru/`, `/en/` prefix):** `/`, `/xizmatlar/`, `/tish-muammolari/`, `/shifokor/`, `/galereya/`, `/aloqa/`, `/qabul/`, `/baho/`
-- **Service Pages (`/xizmatlar/<slug>/`):** `breketlar`, `elaynerlar`, `vinirlar`, `metalkeramika-sirkon`, `implantatsiya`, `restavratsiya`
+- **Service Pages (`/xizmatlar/<slug>/`):** `breketlar`, `elaynerlar`, `vinirlar`, `metalkeramika-sirkon`, `implantatsiya`, `restavratsiya`, `osstem-3d-rentgen`, `zoom-4-oqartirish`
 - **Condition Pages (`/tish-muammolari/<slug>/`):** `qiyshiq-tishlar`, `notogri-prikus`, `tishlar-orasida-boshliq`, `tish-sindi`, `yoqolgan-tish`, `eski-toj-qoraygan`, `tish-yeyilishi-va-jag-ogrigi`, `tish-sezuvchanligi-va-ogrigi`

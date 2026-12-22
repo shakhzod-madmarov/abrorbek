@@ -1,6 +1,6 @@
 {
-  "_BreadcrumbNav-DNlXlZ5N.js": {
-    "file": "assets/BreadcrumbNav-DNlXlZ5N.js",
+  "_BreadcrumbNav-DgE2JWMJ.js": {
+    "file": "assets/BreadcrumbNav-DgE2JWMJ.js",
     "name": "BreadcrumbNav",
     "imports": [
       "_vendor-react-CpE10mCh.js",
@@ -14,12 +14,12 @@
       "_vendor-react-CpE10mCh.js"
     ]
   },
-  "_PageHeader-GG4rFTIv.js": {
-    "file": "assets/PageHeader-GG4rFTIv.js",
+  "_PageHeader-BdgCNyjh.js": {
+    "file": "assets/PageHeader-BdgCNyjh.js",
     "name": "PageHeader",
     "imports": [
       "_vendor-react-CpE10mCh.js",
-      "_BreadcrumbNav-DNlXlZ5N.js"
+      "_BreadcrumbNav-DgE2JWMJ.js"
     ]
   },
   "_problems-BJk4zHv-.js": {
@@ -31,7 +31,7 @@
     "name": "vendor-react"
   },
   "index.html": {
-    "file": "assets/index-C-Gy2heH.js",
+    "file": "assets/index-C5U6iux5.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -50,13 +50,15 @@
       "src/pages/Services.jsx"
     ],
     "css": [
-      "assets/index-DZXDhZ8-.css"
+      "assets/index-C1GCUN7Z.css"
     ],
     "assets": [
       "assets/aligners-480-Cz5b0lk_.webp",
       "assets/aligners-768-CvIiOi93.webp",
       "assets/braces-480-DWcxyyAR.webp",
       "assets/braces-768-CAfd2Aqd.webp",
+      "assets/cbct-480-De8ztlA4.webp",
+      "assets/cbct-768-9YgjoKo1.webp",
       "assets/crowns-480-D4d1LZNz.webp",
       "assets/crowns-768-BedmyINX.webp",
       "assets/implant-480-CQrUwCEn.webp",
@@ -65,6 +67,8 @@
       "assets/restoration-768-B83PmwmC.webp",
       "assets/veneers-480-D67543i5.webp",
       "assets/veneers-768-CRGq_zpc.webp",
+      "assets/whitening-480-CGP8Tg5Z.webp",
+      "assets/whitening-768-DqX1hXYT.webp",
       "assets/clinic_lobby-B_nX4H4c.webp",
       "assets/clinic_room_2-B0kB5dKa.webp",
       "assets/treatment_braces-BFP6LLwP.webp",
@@ -73,6 +77,8 @@
       "assets/treatment_crowns-BAZLyjR6.webp",
       "assets/treatment_implant-DG0nqcuw.webp",
       "assets/treatment_restoration-DJwf_bO3.webp",
+      "assets/treatment_cbct-2m1KfRx6.webp",
+      "assets/treatment_whitening-B9NoVQFV.webp",
       "assets/manrope-cyrillic-ext-wght-normal-CjXd_BBD.woff2",
       "assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2",
       "assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2",
@@ -144,6 +150,14 @@
     "file": "assets/braces-768-CAfd2Aqd.webp",
     "src": "src/assets/thumbnails/braces-768.webp"
   },
+  "src/assets/thumbnails/cbct-480.webp": {
+    "file": "assets/cbct-480-De8ztlA4.webp",
+    "src": "src/assets/thumbnails/cbct-480.webp"
+  },
+  "src/assets/thumbnails/cbct-768.webp": {
+    "file": "assets/cbct-768-9YgjoKo1.webp",
+    "src": "src/assets/thumbnails/cbct-768.webp"
+  },
   "src/assets/thumbnails/crowns-480.webp": {
     "file": "assets/crowns-480-D4d1LZNz.webp",
     "src": "src/assets/thumbnails/crowns-480.webp"
@@ -176,6 +190,14 @@
     "file": "assets/veneers-768-CRGq_zpc.webp",
     "src": "src/assets/thumbnails/veneers-768.webp"
   },
+  "src/assets/thumbnails/whitening-480.webp": {
+    "file": "assets/whitening-480-CGP8Tg5Z.webp",
+    "src": "src/assets/thumbnails/whitening-480.webp"
+  },
+  "src/assets/thumbnails/whitening-768.webp": {
+    "file": "assets/whitening-768-DqX1hXYT.webp",
+    "src": "src/assets/thumbnails/whitening-768.webp"
+  },
   "src/assets/treatment_aligners.webp": {
     "file": "assets/treatment_aligners-D8rYIh4A.webp",
     "src": "src/assets/treatment_aligners.webp"
@@ -183,6 +205,10 @@
   "src/assets/treatment_braces.webp": {
     "file": "assets/treatment_braces-BFP6LLwP.webp",
     "src": "src/assets/treatment_braces.webp"
+  },
+  "src/assets/treatment_cbct.webp": {
+    "file": "assets/treatment_cbct-2m1KfRx6.webp",
+    "src": "src/assets/treatment_cbct.webp"
   },
   "src/assets/treatment_crowns.webp": {
     "file": "assets/treatment_crowns-BAZLyjR6.webp",
@@ -200,55 +226,59 @@
     "file": "assets/treatment_veneers-NM-Y47Aw.webp",
     "src": "src/assets/treatment_veneers.webp"
   },
+  "src/assets/treatment_whitening.webp": {
+    "file": "assets/treatment_whitening-B9NoVQFV.webp",
+    "src": "src/assets/treatment_whitening.webp"
+  },
   "src/pages/AboutDoctor.jsx": {
-    "file": "assets/AboutDoctor-BCmJuOb7.js",
+    "file": "assets/AboutDoctor-Dpv8_SBq.js",
     "name": "AboutDoctor",
     "src": "src/pages/AboutDoctor.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-CpE10mCh.js",
       "index.html",
-      "_PageHeader-GG4rFTIv.js",
-      "_BreadcrumbNav-DNlXlZ5N.js"
+      "_PageHeader-BdgCNyjh.js",
+      "_BreadcrumbNav-DgE2JWMJ.js"
     ]
   },
   "src/pages/Booking.jsx": {
-    "file": "assets/Booking-BGEHO-Ww.js",
+    "file": "assets/Booking-CweIoor2.js",
     "name": "Booking",
     "src": "src/pages/Booking.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-CpE10mCh.js",
-      "_BreadcrumbNav-DNlXlZ5N.js",
+      "_BreadcrumbNav-DgE2JWMJ.js",
       "index.html"
     ]
   },
   "src/pages/Contact.jsx": {
-    "file": "assets/Contact-Db1XyE-9.js",
+    "file": "assets/Contact-C2ONPZyA.js",
     "name": "Contact",
     "src": "src/pages/Contact.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-CpE10mCh.js",
       "index.html",
-      "_PageHeader-GG4rFTIv.js",
-      "_BreadcrumbNav-DNlXlZ5N.js"
+      "_PageHeader-BdgCNyjh.js",
+      "_BreadcrumbNav-DgE2JWMJ.js"
     ]
   },
   "src/pages/FeedbackGate.jsx": {
-    "file": "assets/FeedbackGate-Be1k8RHh.js",
+    "file": "assets/FeedbackGate-JyJ4sNiD.js",
     "name": "FeedbackGate",
     "src": "src/pages/FeedbackGate.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-CpE10mCh.js",
-      "_PageHeader-GG4rFTIv.js",
+      "_PageHeader-BdgCNyjh.js",
       "index.html",
-      "_BreadcrumbNav-DNlXlZ5N.js"
+      "_BreadcrumbNav-DgE2JWMJ.js"
     ]
   },
   "src/pages/Gallery.jsx": {
-    "file": "assets/Gallery-DIC4ECWZ.js",
+    "file": "assets/Gallery-Chvw3-6k.js",
     "name": "Gallery",
     "src": "src/pages/Gallery.jsx",
     "isDynamicEntry": true,
@@ -256,57 +286,57 @@
       "_vendor-react-CpE10mCh.js",
       "index.html",
       "_FilterPills-YYq592jF.js",
-      "_PageHeader-GG4rFTIv.js",
-      "_BreadcrumbNav-DNlXlZ5N.js"
+      "_PageHeader-BdgCNyjh.js",
+      "_BreadcrumbNav-DgE2JWMJ.js"
     ]
   },
   "src/pages/ProblemDetail.jsx": {
-    "file": "assets/ProblemDetail-CDTj5WV5.js",
+    "file": "assets/ProblemDetail-C_obQg_7.js",
     "name": "ProblemDetail",
     "src": "src/pages/ProblemDetail.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-CpE10mCh.js",
-      "_BreadcrumbNav-DNlXlZ5N.js",
+      "_BreadcrumbNav-DgE2JWMJ.js",
       "index.html",
       "_problems-BJk4zHv-.js"
     ]
   },
   "src/pages/ProblemsHub.jsx": {
-    "file": "assets/ProblemsHub-C4aGfZxI.js",
+    "file": "assets/ProblemsHub-BIFV66T7.js",
     "name": "ProblemsHub",
     "src": "src/pages/ProblemsHub.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-CpE10mCh.js",
       "index.html",
-      "_PageHeader-GG4rFTIv.js",
+      "_PageHeader-BdgCNyjh.js",
       "_problems-BJk4zHv-.js",
-      "_BreadcrumbNav-DNlXlZ5N.js"
+      "_BreadcrumbNav-DgE2JWMJ.js"
     ]
   },
   "src/pages/ServiceDetail.jsx": {
-    "file": "assets/ServiceDetail-16m2whtX.js",
+    "file": "assets/ServiceDetail-CDIYa4nk.js",
     "name": "ServiceDetail",
     "src": "src/pages/ServiceDetail.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-CpE10mCh.js",
       "index.html",
-      "_BreadcrumbNav-DNlXlZ5N.js"
+      "_BreadcrumbNav-DgE2JWMJ.js"
     ]
   },
   "src/pages/Services.jsx": {
-    "file": "assets/Services-BRqfCKnj.js",
+    "file": "assets/Services-BiZT2_i2.js",
     "name": "Services",
     "src": "src/pages/Services.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-CpE10mCh.js",
-      "_FilterPills-YYq592jF.js",
       "index.html",
-      "_PageHeader-GG4rFTIv.js",
-      "_BreadcrumbNav-DNlXlZ5N.js"
+      "_FilterPills-YYq592jF.js",
+      "_PageHeader-BdgCNyjh.js",
+      "_BreadcrumbNav-DgE2JWMJ.js"
     ]
   }
 }

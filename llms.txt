@@ -36,6 +36,8 @@
 - [Metal-Ceramic & Zirconia Crowns (Sirkon / Metallokeramika)](https://dr-abrorbek.uz/xizmatlar/metalkeramika-sirkon/) — Functional prosthetics + Zirconia vs. Metal-Ceramic comparison
 - [Dental Implants & Prosthetics (Implantatsiya)](https://dr-abrorbek.uz/xizmatlar/implantatsiya/) — Missing tooth replacement + Implant vs. Fixed Bridge comparison
 - [Aesthetic Tooth Restoration (Restavratsiya)](https://dr-abrorbek.uz/xizmatlar/restavratsiya/) — Chipped teeth, gaps & cavities restored under loupes and rubber dam
+- [OSSTEM 3D CBCT & TRG Diagnostics (OSSTEM 3D Rentgen)](https://dr-abrorbek.uz/xizmatlar/osstem-3d-rentgen/) — Low-dose 3D tomography, OPG panoramic & cephalometric scan (~10 sec, 0.05–0.08 mm voxel, MAR)
+- [Zoom 4 LED Teeth Whitening (Zoom 4 Oqartirish)](https://dr-abrorbek.uz/xizmatlar/zoom-4-oqartirish/) — Cold blue LED (400–505 nm) with 3 intensity levels, LiquiDam gingival shield & ACP remineralization
 
 ## Dental Symptom Guides ("What, Why, When & How")
 
@@ -51,4 +53,4 @@
 ## Extended Knowledge Base
 
 - [Full Clinical & Q&A Profile (`llms-full.txt`)](https://dr-abrorbek.uz/llms-full.txt)
-- [XML Sitemap (66 localized URLs)](https://dr-abrorbek.uz/sitemap.xml)
+- [XML Sitemap (72 localized URLs)](https://dr-abrorbek.uz/sitemap.xml)
