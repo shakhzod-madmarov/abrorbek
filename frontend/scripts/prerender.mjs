@@ -182,18 +182,19 @@ const run = async () => {
     }
 
     const dedupedHtml = html.replace(
-      /<link\s+rel="preload"\s+as="image"\s+href="\/photos\/shifokorlar\/abrorbek-usarov-800\.webp"[^>]*\/?>/gi,
+      /<link\s+rel="preload"\s+as="image"\s+href="\/dr_abrorbek_video_poster\.webp"[^>]*\/?>/gi,
       "",
     );
     const withBody = templateHtml.replace('<div id="root"></div>', () => `<div id="root">${dedupedHtml}</div>`);
     let finalHtml = applySeoHead(withBody, seo, route.lang);
-    if (route.urlPath === "/" || route.urlPath === "/ru/" || route.urlPath === "/en/") {
-      const heroFont = route.urlPath === "/ru/" ? playfairCyr : playfairLatin;
+    const cleanUrlPath = route.urlPath.replace(/\/+$/, "") || "/";
+    if (cleanUrlPath === "/" || cleanUrlPath === "/ru" || cleanUrlPath === "/en") {
+      const heroFont = cleanUrlPath === "/ru" ? playfairCyr : playfairLatin;
       const preloads = [
         heroFont
           ? `<link rel="preload" href="/assets/${heroFont}" as="font" type="font/woff2" crossorigin />`
           : "",
-        '<link rel="preload" as="image" href="/photos/shifokorlar/abrorbek-usarov-800.webp" fetchpriority="high" />',
+        '<link rel="preload" as="image" href="/dr_abrorbek_video_poster.webp" fetchpriority="high" />',
       ]
         .filter(Boolean)
         .join("\n    ");

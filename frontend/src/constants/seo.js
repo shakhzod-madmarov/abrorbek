@@ -25,9 +25,9 @@ export const PAGE_SEO = {
       en: "Dr. Abrorbek Usarov | Prosthodontist & Orthodontist in Tashkent",
     },
     description: {
-      uz: "Toshkentda 8+ yillik tajribaga ega ortoped va ortodont stomatolog Abrorbek Usarov (TDSI, EMU Magistr). Breket, elayner, vinir, metallokeramika, sirkon, implant va restavratsiya. +998 95 338 99 88.",
-      ru: "Стоматолог-ортопед и ортодонт в Ташкенте Аброрбек Усаров (ТГСИ, магистр EMU, стаж 8+ лет). Брекеты, элайнеры, виниры, цирконий, импланты и реставрация в клинике Aura Smile.",
-      en: "Tashkent prosthodontist and orthodontist Dr. Abrorbek Usarov (8+ years experience, TSDI & EMU Master's). Braces, clear aligners, porcelain veneers, zirconia crowns, implants & restorations.",
+      uz: "Toshkentda ortoped-ortodont Abrorbek Usarov (8+ yil, EMU Magistr). Breket, elayner, vinir, sirkon, implant va restavratsiya. +998 95 338 99 88.",
+      ru: "Ортопед-ортодонт в Ташкенте Аброрбек Усаров (ТГСИ, магистр EMU, 8+ лет). Брекеты, элайнеры, виниры, цирконий, импланты. +998 95 338 99 88.",
+      en: "Tashkent orthodontist & prosthodontist Dr. Abrorbek Usarov (8+ yrs, EMU Master's). Braces, aligners, veneers, zirconia & implants. +998 95 338 99 88.",
     },
     keywords: {
       uz: "Toshkentda ortodont, Toshkentda ortoped stomatolog, yaxshi stomatolog Toshkent, breket Toshkent, breket qo'yish narxi Toshkent, elayner Toshkent, vinir Toshkent, sirkon toj Toshkent, metallokeramika Toshkent, implant Toshkent, tish restavratsiyasi Toshkent, Dr. Abrorbek Usarov, Aura Smile Toshkent, тиш шифокори Тошкент, брекет қўйиш Тошкент, винир Тошкент, имплант Тошкент",
@@ -37,14 +37,14 @@ export const PAGE_SEO = {
   },
   "/shifokor": {
     title: {
-      uz: "Abrorbek Usarov haqida — Toshkentda Ortoped-Ortodont | EMU Magistr",
-      ru: "О враче Аброрбеке Усарове — Ортопед-ортодонт в Ташкенте | Магистр EMU",
-      en: "About Dr. Abrorbek Usarov — Tashkent Prosthodontist & Orthodontist",
+      uz: "Dr. Abrorbek Usarov haqida — Toshkent | EMU Magistr",
+      ru: "О враче Аброрбеке Усарове — Ташкент | Магистр EMU",
+      en: "About Dr. Abrorbek Usarov — Tashkent Orthodontist",
     },
     description: {
-      uz: "Toshkent Davlat Stomatologiya instituti va EMU universiteti magistri Abrorbek Usarov (8+ yil tajriba). Yevropa va Yaponiya standartlari, sertifikatlar va Toshkentdagi qabul tartibi.",
-      ru: "Образование (ТГСИ, магистратура EMU), стаж более 8 лет, сертификаты и европейско-японские стандарты работы ортопеда-ортодонта Аброрбека Усарова в Ташкенте.",
-      en: "Meet Dr. Abrorbek Usarov: 8+ years experience, TSDI & EMU University Master's training, European & Japanese dental standards, and verified credentials in Tashkent.",
+      uz: "TDSI va EMU magistri Abrorbek Usarov (8+ yil tajriba). Yevropa-Yaponiya standartlari, sertifikatlar va Toshkentdagi qabul tartibi.",
+      ru: "ТГСИ, магистратура EMU, 8+ лет стажа, сертификаты и европейско-японские стандарты работы ортопеда-ортодонта Аброрбека Усарова в Ташкенте.",
+      en: "Dr. Abrorbek Usarov: 8+ years experience, TSDI & EMU Master's, European & Japanese dental standards and verified credentials in Tashkent.",
     },
     keywords: {
       uz: "Abrorbek Usarov Baxtiyor o'g'li, Toshkent Davlat Stomatologiya instituti, EMU universiteti Magistr, Toshkent ortoped ortodont, stomatolog rezyume sertifikat, Аброрбек Усаров стоматолог Тошкент",
@@ -54,14 +54,14 @@ export const PAGE_SEO = {
   },
   "/xizmatlar": {
     title: {
-      uz: "Toshkentda stomatologiya xizmatlari: Breket, Elayner, Vinir, Implant | Dr. Abrorbek",
-      ru: "Услуги стоматолога в Ташкенте: Брекеты, Элайнеры, Виниры, Импланты | Dr. Abrorbek",
-      en: "Dental Treatments in Tashkent: Braces, Aligners, Veneers & Implants | Dr. Abrorbek",
+      uz: "Toshkentda stomatologiya xizmatlari | Dr. Abrorbek",
+      ru: "Услуги стоматолога в Ташкенте | Dr. Abrorbek",
+      en: "Dental Treatments in Tashkent | Dr. Abrorbek",
     },
     description: {
-      uz: "Toshkentda Yevropa va Yaponiya standartlari asosida breket, elayner, vinir, metallokeramika, sirkon toj, implant va estetik restavratsiya xizmatlari. Qulay va og'riqsiz yechimlar.",
-      ru: "Функциональные и эстетические услуги в Ташкенте: брекеты, элайнеры, виниры, металлокерамика, циркониевые коронки, имплантация и реставрация по стандартам Европы и Японии.",
-      en: "Comprehensive orthodontic, prosthodontic, implant, and aesthetic restoration treatments in Tashkent using modern European & Japanese standards.",
+      uz: "Toshkentda breket, elayner, vinir, metallokeramika, sirkon toj, implant va restavratsiya — Yevropa va Yaponiya standartlarida og'riqsiz davolash.",
+      ru: "Услуги в Ташкенте: брекеты, элайнеры, виниры, металлокерамика, циркониевые коронки, имплантация и реставрация по стандартам Европы и Японии.",
+      en: "Orthodontic, prosthodontic, implant, and aesthetic restoration treatments in Tashkent using modern European & Japanese standards.",
     },
     keywords: {
       uz: "stomatologiya xizmatlari Toshkent, breket qo'yish Toshkent, elaynerlar narxi, vinirlar Toshkent, sirkon va metallokeramika, tish implanti, tish restavratsiyasi, тиш даволаш хизматлари Тошкент",
@@ -93,7 +93,7 @@ export const PAGE_SEO = {
       en: "Contact & Location — Tashkent | Dr. Abrorbek Usarov",
     },
     description: {
-      uz: "Toshkent shahrida Dr. Abrorbek Usarov qabuliga yozilish: +998 (95) 338-99-88, Telegram @Aura_smile_uz, Instagram @dr_abrorbek_usarov. Barcha tumanlar uchun qulay qabul.",
+      uz: "Toshkentda Dr. Abrorbek Usarov qabuliga yozilish: +998 (95) 338-99-88, Telegram @Aura_smile_uz, Instagram @dr_abrorbek_usarov.",
       ru: "Контакты ортопеда-ортодонта Аброрбека Усарова в Ташкенте: +998 (95) 338-99-88, Telegram @Aura_smile_uz, Instagram @dr_abrorbek_usarov.",
       en: "Contact Dr. Abrorbek Usarov in Tashkent: +998 (95) 338-99-88, Telegram @Aura_smile_uz, Instagram @dr_abrorbek_usarov.",
     },
@@ -185,7 +185,7 @@ export const getSeoMeta = (cleanPathname = "/", lang = "uz") => {
     const svc = SERVICES.find((s) => s.slug === slug);
     if (svc) {
       return {
-        title: `${getServiceHeading(svc, lang)} | Dr. Abrorbek Usarov`,
+        title: `${getServiceHeading(svc, lang)} | Dr. Abrorbek`,
         description: svc.shortDesc[lang] || svc.shortDesc.uz,
         keywords: [
           SERVICE_KEYWORDS[svc.slug]?.[lang] || SERVICE_KEYWORDS[svc.slug]?.uz,

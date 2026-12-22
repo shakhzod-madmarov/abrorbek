@@ -56,9 +56,9 @@ const CLINIC_IMAGES = [
 
 const PUBLIC_PHOTOS = [
   { path: "/photos/shifokorlar/abrorbek-usarov-800.webp", title: "Dr. Abrorbek Usarov — Toshkentda ortoped va ortodont stomatolog" },
-  { path: "/photos/aura-smile-jizzax-qabulxona-1280.webp", title: "Aura Smile klinikasi qabulxonasi" },
-  { path: "/photos/aura-smile-jizzax-stomatologik-kreslo-1280.webp", title: "Aura Smile davolash xonasi" },
-  { path: "/photos/aura-smile-jizzax-davolash-kabineti-680.webp", title: "Aura Smile shisha devorli kabinet" },
+  { path: "/photos/aura-smile-qabulxona-1280.webp", title: "Aura Smile klinikasi qabulxonasi — Toshkent" },
+  { path: "/photos/aura-smile-stomatologik-kreslo-1280.webp", title: "Aura Smile davolash xonasi — Toshkent" },
+  { path: "/photos/aura-smile-davolash-kabineti-680.webp", title: "Aura Smile shisha devorli kabinet — Toshkent" },
 ];
 
 const getPriority = (basePath) => {

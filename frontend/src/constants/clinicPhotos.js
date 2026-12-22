@@ -10,15 +10,15 @@ const photo = (name, sizes) => {
 };
 
 export const CLINIC_PHOTOS = {
-  reception: photo("aura-smile-jizzax-qabulxona", [
+  reception: photo("aura-smile-qabulxona", [
     { w: 640, h: 480 },
     { w: 1280, h: 960 },
   ]),
-  chair: photo("aura-smile-jizzax-stomatologik-kreslo", [
+  chair: photo("aura-smile-stomatologik-kreslo", [
     { w: 640, h: 480 },
     { w: 1280, h: 960 },
   ]),
-  suite: photo("aura-smile-jizzax-davolash-kabineti", [{ w: 680, h: 632 }]),
+  suite: photo("aura-smile-davolash-kabineti", [{ w: 680, h: 632 }]),
 };
 
 export const CLINIC_PHOTO_URLS = (siteUrl) =>

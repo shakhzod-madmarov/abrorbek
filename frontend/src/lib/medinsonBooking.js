@@ -204,7 +204,7 @@ export const submitBooking = async ({
       status: "handoff",
       bookingRef,
       summaryText,
-      telegramUrl: DOCTOR.social.telegram,
+      telegramUrl: `${DOCTOR.social.telegram}?text=${encodeURIComponent(summaryText)}`,
     };
   }
 

@@ -43,10 +43,20 @@ for (const file of htmlFiles) {
   const canonical = SITE_URL + "/" + rel.slice(0, -"index.html".length);
   const route = routes.get(canonical);
   if (!route) throw new Error(`Unexpected output path ${rel}`);
+  const decode = (s = "") =>
+    s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&#39;/g, "'");
   const title = content.match(/<title>([^<]+)<\/title>/i)?.[1];
   const description = content.match(/<meta name="description" content="([^"]+)"/i)?.[1];
   if (!title || titles.has(title) || !description || descriptions.has(description)) {
     throw new Error(`Missing or repeated page title or description in ${rel}`);
+  }
+  const cleanTitle = decode(title);
+  const cleanDesc = decode(description);
+  if (cleanTitle.length > 70) {
+    throw new Error(`Title exceeds 70 chars (${cleanTitle.length}) in ${rel}: ${cleanTitle}`);
+  }
+  if (cleanDesc.length > 165) {
+    throw new Error(`Description exceeds 165 chars (${cleanDesc.length}) in ${rel}: ${cleanDesc}`);
   }
   titles.add(title);
   descriptions.add(description);

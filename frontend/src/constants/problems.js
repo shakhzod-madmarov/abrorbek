@@ -9,12 +9,12 @@ export const PROBLEMS = [
     title: L("Qiyshiq yoki zich tishlar", "Кривые или скученные зубы", "Crooked or crowded teeth"),
     heading: L("Tishlar qiyshiq yoki zich joylashgan — Toshkentda qanday to'g'rilanadi?", "Как выровнять кривые или скученные зубы в Ташкенте?", "How are crooked or crowded teeth straightened?"),
     seoTitle: L(
-      "Qiyshiq tishlarni to'g'rilash Toshkentda — breket va elayner | Dr. Abrorbek Usarov",
-      "Выравнивание кривых зубов в Ташкенте: брекеты и элайнеры | Dr. Abrorbek Usarov",
-      "Straightening crooked teeth in Tashkent — braces & aligners | Dr. Abrorbek Usarov"
+      "Qiyshiq tishlarni tekislash Toshkentda | Dr. Abrorbek",
+      "Выравнивание кривых зубов в Ташкенте | Dr. Abrorbek",
+      "Crooked teeth alignment in Tashkent | Dr. Abrorbek"
     ),
     description: L(
-      "Qiyshiq yoki zich tishlarni Toshkentda breket va elaynerlar bilan og'riqsiz to'g'rilash. Qachon breket, qachon elayner yaxshiroq? Dr. Abrorbek Usarov, +998 95 338 99 88.",
+      "Qiyshiq yoki zich tishlarni Toshkentda breket va elaynerlar bilan og'riqsiz to'g'rilash. Dr. Abrorbek Usarov, +998 95 338 99 88.",
       "Безболезненное выравнивание кривых и скученных зубов в Ташкенте брекетами и элайнерами у доктора Аброрбека Усарова (ТГСИ, магистр EMU).",
       "Gentle correction of crooked or crowded teeth in Tashkent using braces and clear aligners by Dr. Abrorbek Usarov."
     ),
@@ -80,9 +80,9 @@ export const PROBLEMS = [
     title: L("Noto'g'ri prikus (tishlash)", "Неправильный прикус", "Bite misalignment"),
     heading: L("Prikus noto'g'ri bo'lsa nima oqibatlar va qanday yechimlar bor?", "Почему важно исправлять неправильный прикус в Ташкенте?", "Why does bite alignment matter and how is it fixed?"),
     seoTitle: L(
-      "Noto'g'ri prikusni to'g'rilash Toshkentda — ortoped va ortodont | Dr. Abrorbek Usarov",
-      "Исправление прикуса в Ташкенте у ортопеда-ортодонта | Dr. Abrorbek Usarov",
-      "Bite correction in Tashkent — prosthodontist & orthodontist | Dr. Abrorbek Usarov"
+      "Prikusni to'g'rilash Toshkentda — ortodont | Dr. Abrorbek",
+      "Исправление прикуса в Ташкенте | Dr. Abrorbek",
+      "Bite correction in Tashkent — orthodontist | Dr. Abrorbek"
     ),
     description: L(
       "Yuqori va pastki jag' prikusini Toshkentda funksional va estetik to'g'rilash. Tish yeyilishi va jag' og'rig'ining oldini olish. Dr. Abrorbek Usarov.",
@@ -142,9 +142,9 @@ export const PROBLEMS = [
     title: L("Tishlar orasidagi bo'shliq (diastema)", "Щели между зубами (диастема)", "Gaps between teeth"),
     heading: L("Old tishlar orasidagi bo'shliqni Toshkentda qanday yopish mumkin?", "Как убрать щели между зубами в Ташкенте?", "How can gaps between front teeth be closed?"),
     seoTitle: L(
-      "Tishlar orasidagi bo'shliqni yopish Toshkentda — vinir, elayner, restavratsiya | Dr. Abrorbek",
-      "Закрытие щелей между зубами в Ташкенте: виниры, элайнеры, реставрация | Dr. Abrorbek",
-      "Closing gaps between teeth in Tashkent — veneers, aligners, bonding | Dr. Abrorbek"
+      "Tishlar orasidagi bo'shliqni yopish Toshkentda | Dr. Abrorbek",
+      "Закрытие щелей между зубами в Ташкенте | Dr. Abrorbek",
+      "Closing tooth gaps in Tashkent | Dr. Abrorbek"
     ),
     description: L(
       "Diastema va tremalarni bemor holatiga qarab elayner, breket, kompozit restavratsiya yoki keramik vinir bilan yopish. Toshkent, Dr. Abrorbek Usarov.",
@@ -200,12 +200,12 @@ export const PROBLEMS = [
     title: L("Tish sindi yoki plomba tushdi", "Скол зуба или выпала пломба", "Chipped tooth or lost filling"),
     heading: L("Tish sinib ketdi yoki plomba tushdi — Toshkentda qanday tiklanadi?", "Скол зуба или выпала пломба — восстановление в Ташкенте", "Chipped tooth or lost filling — how is it repaired?"),
     seoTitle: L(
-      "Singan tishni tiklash Toshkentda — restavratsiya, vinir, sirkon toj | Dr. Abrorbek",
-      "Восстановление сколотого зуба в Ташкенте | Dr. Abrorbek Usarov",
-      "Repairing a chipped tooth in Tashkent — composite & crowns | Dr. Abrorbek"
+      "Singan tishni tiklash Toshkentda — restavratsiya | Dr. Abrorbek",
+      "Восстановление сколотого зуба в Ташкенте | Dr. Abrorbek",
+      "Chipped tooth repair in Tashkent | Dr. Abrorbek"
     ),
     description: L(
-      "Singan old yoki chaynash tishini lupa va kofferdam ostida tabiiy shaklda tiklash: Toshkentda estetik restavratsiya, vinir yoki sirkon toj. Dr. Abrorbek Usarov.",
+      "Singan tishni Toshkentda lupa va kofferdam ostida tiklash: estetik restavratsiya, vinir yoki sirkon toj. Dr. Abrorbek Usarov.",
       "Эстетическая реставрация сколов, восстановление выпавшей пломбы или установка коронки под оптикой в Ташкенте.",
       "Precision repair of chipped teeth and lost fillings in Tashkent under loupes: layered restoration, veneers, or zirconia crowns."
     ),
@@ -261,9 +261,9 @@ export const PROBLEMS = [
     title: L("Yo'qolgan tish o'rnini to'ldirish", "Отсутствие одного или нескольких зубов", "Missing teeth"),
     heading: L("Tish yo'qolgan bo'lsa: implant, ko'prik yoki qanday yechim yaxshi?", "Что лучше при потере зуба в Ташкенте: имплант или мост?", "Missing tooth: implant vs. ceramic bridge?"),
     seoTitle: L(
-      "Yo'qolgan tish o'rniga implant Toshkentda | Dr. Abrorbek Usarov",
-      "Имплант или коронка при потере зуба в Ташкенте | Dr. Abrorbek Usarov",
-      "Replacing missing teeth in Tashkent — implants & bridges | Dr. Abrorbek"
+      "Yo'qolgan tish o'rniga implant Toshkentda | Dr. Abrorbek",
+      "Имплант или мост при потере зуба в Ташкенте | Dr. Abrorbek",
+      "Missing tooth replacement in Tashkent | Dr. Abrorbek"
     ),
     description: L(
       "Yo'qolgan tish o'rniga qo'shni tishlarni charxlamasdan implant yoki sirkon ko'prik bilan funksional tiklash. Toshkent Aura Smile.",
@@ -319,9 +319,9 @@ export const PROBLEMS = [
     title: L("Eski toj cheti qoraygan yoki noqulay", "Потемнела десна у старой коронки", "Dark line or poor fit on old crowns"),
     heading: L("Eski tojlar milk chetini qoraytirsa yoki noqulay bo'lsa nima qilish kerak?", "Что делать, если старые коронки темнеют или натирают десну?", "How to fix aging crowns with dark gum lines?"),
     seoTitle: L(
-      "Eski tojlarni sirkon va vinirga almashtirish Toshkentda | Dr. Abrorbek Usarov",
-      "Замена старых коронок на цирконий в Ташкенте | Dr. Abrorbek Usarov",
-      "Replacing old crowns with zirconia in Tashkent — Dr. Abrorbek"
+      "Eski tojni sirkonga almashtirish Toshkentda | Dr. Abrorbek",
+      "Замена старых коронок в Ташкенте | Dr. Abrorbek",
+      "Replacing old crowns with zirconia in Tashkent | Dr. Abrorbek"
     ),
     description: L(
       "Milk chetini qoraytirgan yoki ovqat kiradigan eski tojlarni Toshkentda lupa ostida aniq sirkon tojlar va vinirlarga almashtirish. Dr. Abrorbek Usarov.",
@@ -378,12 +378,12 @@ export const PROBLEMS = [
     title: L("Tish yeyilishi va jag' bo'g'imi chirsillashi", "Стираемость зубов и щёлканье челюсти", "Tooth wear & TMJ discomfort"),
     heading: L("Nega tishlar yeyilib qisqaradi va jag' bo'g'imi chirsillaydi?", "Почему стираются зубы и щёлкает челюсть — лечение в Ташкенте", "Why teeth wear down and jaws click"),
     seoTitle: L(
-      "Tish yeyilishi, bruksizm va jag' chirsillashi davolash Toshkentda | Dr. Abrorbek",
-      "Лечение стираемости зубов и дисфункции ВНЧС в Ташкенте | Dr. Abrorbek",
-      "Tooth wear, bruxism & TMJ bite balance in Tashkent | Dr. Abrorbek"
+      "Tish yeyilishi va jag' og'rig'i davolash Toshkentda | Dr. Abrorbek",
+      "Лечение стираемости зубов и ВНЧС в Ташкенте | Dr. Abrorbek",
+      "Tooth wear & TMJ care in Tashkent | Dr. Abrorbek"
     ),
     description: L(
-      "Tishlar yeyilishi, tunda tish g'ijirlatish (bruksizm) va jag' bo'g'imi chirsillashini prikusni tiklash, kapa, restavratsiya va sirkon tojlar bilan davolash. Toshkent.",
+      "Tish yeyilishi, bruksizm va jag' bo'g'imi chirsillashini Toshkentda prikusni tiklash, kapa va sirkon tojlar bilan davolash. +998 95 338 99 88.",
       "Восстановление высоты прикуса и защита зубов при стираемости, бруксизме и щёлканье челюсти в Ташкенте у ортопеда-ортодонта.",
       "Restoring vertical bite height and protecting teeth from wear, bruxism, and jaw clicking in Tashkent."
     ),
@@ -440,12 +440,12 @@ export const PROBLEMS = [
     title: L("Tish sezuvchanligi va tishlashda og'riq", "Чувствительность зубов и боль при накусывании", "Tooth sensitivity & pain on biting"),
     heading: L("Tish sovuq-issiqdan zirqirasa yoki tishlaganda og'risa nima sababdan?", "Почему зуб реагирует на холодное или болит при накусывании?", "Why do teeth hurt with cold or biting?"),
     seoTitle: L(
-      "Tish sezuvchanligi va og'rig'i Toshkentda — karies, plomba, restavratsiya | Dr. Abrorbek",
-      "Чувствительность и боль в зубе в Ташкенте — лечение | Dr. Abrorbek Usarov",
-      "Sensitive teeth & biting pain in Tashkent | Dr. Abrorbek Usarov"
+      "Tish sezuvchanligi va og'rig'i Toshkentda | Dr. Abrorbek",
+      "Чувствительность и боль в зубе в Ташкенте | Dr. Abrorbek",
+      "Sensitive teeth & biting pain in Tashkent | Dr. Abrorbek"
     ),
     description: L(
-      "Tish sovuq-issiqdan zirqirashi, eski plomba ostida og'riq va yorilish belgilari. Qachon karies davolash, restavratsiya yoki toj kerak? Toshkent, Dr. Abrorbek Usarov.",
+      "Tish sovuqdan zirqirashi, eski plomba ostida og'riq va yorilishni Toshkentda lupa ostida diagnostika va restavratsiya bilan davolash.",
       "Почему возникает чувствительность к холодному и боль при накусывании в Ташкенте. Диагностика скрытого кариеса и бережное восстановление.",
       "Causes of sensitivity to cold/hot and biting pain in Tashkent, and when composite restoration or crown protection saves the tooth."
     ),
@@ -503,12 +503,12 @@ export const PROBLEMS_HUB = {
     "Select a dental concern to explore symptoms, causes, and how Dr. Abrorbek Usarov resolves it comfortably in Tashkent."
   ),
   seoTitle: L(
-    "Tish muammolari: qiyshiq tishlar, prikus, sinish, tojlar | Dr. Abrorbek Toshkent",
-    "Проблемы с зубами: прикус, сколы, стираемость, коронки | Dr. Abrorbek Ташкент",
-    "Dental concerns: crooked teeth, bite, chipped teeth & crowns | Dr. Abrorbek Tashkent"
+    "Tish muammolari va yechimlar Toshkentda | Dr. Abrorbek",
+    "Проблемы с зубами и решения в Ташкенте | Dr. Abrorbek",
+    "Dental concerns & solutions in Tashkent | Dr. Abrorbek"
   ),
   description: L(
-    "Qiyshiq tishlar, noto'g'ri prikus, tishlar orasidagi bo'shliq, tish sinishi, tish yeyilishi, sezuvchanlik, yo'qolgan tish va eski toj muammolari bo'yicha mutaxassis maslahati Toshkentda.",
+    "Qiyshiq tishlar, prikus, tish bo'shlig'i, sinishi, yeyilishi, sezuvchanlik, yo'qolgan tish va eski toj muammolari bo'yicha maslahat Toshkentda.",
     "Решения при скученности зубов, неправильном прикусе, сколах, стираемости, чувствительности, отсутствии зубов и старых коронках в Ташкенте.",
     "Clinical guidance in Tashkent for crooked teeth, bite issues, gaps, broken teeth, wear, sensitivity, missing teeth, and aging crowns."
   ),
