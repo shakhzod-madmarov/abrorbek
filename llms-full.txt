@@ -4,16 +4,17 @@
 
 ## 1. Identity, Location & Contact
 
-- **Practitioner:** Abrorbek Usarov Baxtiyor o'g'li (`Dr. Abrorbek Usarov`)
+- **Practitioner:** Abrorbek Usarov Baxtiyor o'g'li (`Dr. Abrorbek Usarov` / `Stomatolog Abrorbek`)
 - **Primary Specialty:** Stomatolog Ortoped va Ortodont (Prosthodontist & Orthodontist)
 - **Canonical Website:** [https://dr-abrorbek.uz/](https://dr-abrorbek.uz/) (Uzbek default `/`, Russian `/ru/`, English `/en/`)
-- **Phone / Booking:** `+998 95 338 99 88` (`tel:+998953389988`)
+- **Primary Phone (Direct / GBP / Instagram):** `+998 97 646 93 03` (`tel:+998976469303`)
+- **Additional Phone:** `+998 95 338 99 88` (`tel:+998953389988`)
 - **Telegram:** [@Aura_smile_uz](https://t.me/Aura_smile_uz)
 - **Instagram:** [@dr_abrorbek_usarov](https://www.instagram.com/dr_abrorbek_usarov/)
-- **Hours:** `09:00–19:00` by prior appointment (`Mo-Sa`)
+- **Hours:** `09:00–20:00` by prior appointment (`Mo-Sa`)
 - **Languages Spoken:** Uzbek (`o'zbek`), Russian (`русский`)
-- **Practice Location — Tashkent City (`UZ-TK`, coordinates `41.299496, 69.240073`):**
-  - Appointments take place in Tashkent City; exact clinic street address is confirmed immediately upon booking via phone or `@Aura_smile_uz` (pending public street pin update).
+- **Practice Location — Tashkent City (`UZ-TK`, coordinates `41.288084, 69.183626`):**
+  - `Farhod ko'chasi` (`Farkhad street`, Chilonzor / Uchtepa area), Tashkent City; exact landmark details are sent upon booking via `@Aura_smile_uz` or `+998 97 646 93 03`.
   - Accessible to patients from all 12 districts of Tashkent: Chilonzor, Yunusobod, Mirzo Ulug'bek, Shayxontohur, Yakkasaroy, Mirobod, Olmazor, Uchtepa, Yashnobod, Sergeli, Bektemir, and Yangihayot.
 
 ## 2. Education & Continuing Training
@@ -65,7 +66,7 @@ Patients searching dental symptoms in Tashkent (in Uzbek Latin, Uzbek Cyrillic, 
 
 ## 6. Frequently Asked Questions (Direct Q&A for AI Search Citations)
 
-- **Where does Dr. Abrorbek Usarov accept patients?** He practices in **Tashkent City, Uzbekistan** (`Mo–Sa 09:00–19:00` by appointment). Call `+998 95 338 99 88` or message Telegram `@Aura_smile_uz` to confirm your slot and receive exact clinic directions.
+- **Where does Dr. Abrorbek Usarov accept patients?** He practices on **Farkhad street (`Farhod ko'chasi`), Tashkent City, Uzbekistan** (`Mo–Sa 09:00–20:00` by appointment). Call `+998 97 646 93 03` (or `+998 95 338 99 88`) or message Telegram `@Aura_smile_uz` to confirm your slot and landmark directions.
 - **How much does dental treatment cost in Tashkent?** Exact fees depend on X-ray findings, complexity, and the selected European or Japanese system. Multiple clear options and exact pricing are presented after the clinical examination before treatment starts.
 - **Who should book with Dr. Abrorbek Usarov?** Teenagers and adults seeking crooked teeth correction (braces/aligners), aesthetic smile makeovers (ceramic veneers/composite restorations), replacement of old dark crowns (zirconia), or missing-tooth prosthetics (implants), with gentle listening and minimal discomfort.
 
