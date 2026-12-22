@@ -1,0 +1,76 @@
+# Dr. Abrorbek Usarov — Complete Tashkent Clinical Profile & Q&A Guide (`llms-full.txt`)
+
+> Comprehensive, machine-readable clinical reference for **Abrorbek Usarov Baxtiyor o'g'li** (`https://dr-abrorbek.uz/`), an orthodontist and prosthodontist with **over 8 years of experience** practicing in **Tashkent City, Uzbekistan**.
+
+## 1. Identity, Location & Contact
+
+- **Practitioner:** Abrorbek Usarov Baxtiyor o'g'li (`Dr. Abrorbek Usarov`)
+- **Primary Specialty:** Stomatolog Ortoped va Ortodont (Prosthodontist & Orthodontist)
+- **Canonical Website:** [https://dr-abrorbek.uz/](https://dr-abrorbek.uz/) (Uzbek default `/`, Russian `/ru/`, English `/en/`)
+- **Phone / Booking:** `+998 95 338 99 88` (`tel:+998953389988`)
+- **Telegram:** [@Aura_smile_uz](https://t.me/Aura_smile_uz)
+- **Instagram:** [@dr_abrorbek_usarov](https://www.instagram.com/dr_abrorbek_usarov/)
+- **Hours:** `09:00–19:00` by prior appointment (`Mo-Sa`)
+- **Languages Spoken:** Uzbek (`o'zbek`), Russian (`русский`)
+- **Practice Location — Tashkent City (`UZ-TK`, coordinates `41.299496, 69.240073`):**
+  - Appointments take place in Tashkent City; exact clinic street address is confirmed immediately upon booking via phone or `@Aura_smile_uz` (pending public street pin update).
+  - Accessible to patients from all 12 districts of Tashkent: Chilonzor, Yunusobod, Mirzo Ulug'bek, Shayxontohur, Yakkasaroy, Mirobod, Olmazor, Uchtepa, Yashnobod, Sergeli, Bektemir, and Yangihayot.
+
+## 2. Education & Continuing Training
+
+- **Tashkent State Dental Institute (`TDSI` / `ТГСИ`):** Higher medical dental degree (`Stomatologiya fakulteti`).
+- **EMU University (Tashkent):** Master's degree (`Magistratura`) focused on orthodontics and prosthodontics.
+- **Verified Postgraduate Certificates:**
+  1. **Ortho Academy (2025):** *"Mini-Residency"* orthodontics programme (`Ortodontiya bo'yicha «Mini-Rezidentura»`).
+  2. **Dental Academy, Tashkent (2025):** *"Veneers from A to Z"*, 16 hours (`«Vinirlar A dan Z gacha»`).
+  3. **Dental Academy (2024):** *Mastering Advanced Techniques in Crown and Veneer Preparation*.
+  4. **Bek Dental — Project Orthofocus (2024):** *"Modern orthodontic treatment methods 2.0"*, 32 hours.
+  5. **Dental Academy & Bek Dental Academy (2024):** *Front and Posterior Tooth Restoration — hands-on course*.
+
+## 3. Clinical Philosophy, Materials & Equipment
+
+- **Philosophy:** Listening closely to every patient's concerns first to provide comfortable, painless, straightforward solutions ("Har bir bemor go'zal tabassumga va mamnun bo'lishga loyiq" / "Every patient deserves a beautiful smile and full satisfaction").
+- **European & Japanese Standards:** Certified European and Japanese restorative composites, bonding adhesives, ceramics, zirconia blocks, and orthodontic brackets/aligners.
+- **Precision Workflow:** Routine use of dental magnifying loupes, rubber dam (`kofferdam`) isolation to prevent moisture contamination, digital X-ray / bite analysis before orthodontics or prosthetics, and functional TMJ-balanced occlusion.
+
+## 4. Services & Decision Comparisons (How Patients Choose)
+
+1. **Orthodontic Braces (`/xizmatlar/breketlar/`):**
+   - Metal, aesthetic ceramic, and self-ligating European/Japanese bracket systems; typical duration **12–18 months** (mild cases 8–10 months); painless bonding in 45–60 min.
+   - *Braces vs. Aligners:* Braces offer maximum biomechanical control for severe crowding, deep bites, crossbites, and root torque; aligners offer near-invisible removability for mild-to-moderate alignment.
+2. **Clear Aligners (`/xizmatlar/elaynerlar/`):**
+   - Virtually invisible removable orthodontic trays changed every 10–14 days with digital smile movement preview before treatment starts.
+3. **Aesthetic Ceramic Veneers (`/xizmatlar/vinirlar/`):**
+   - Ultra-thin (`0.3–0.5 mm`) enamel-preserving porcelain veneers designed for natural translucency, shape, and color stability; prepared under loupes.
+   - *Veneers vs. Composite Restoration:* Porcelain veneers retain color/gloss for many years across 6–10 smile teeth; direct composite restoration works best in 1 visit for individual chips, small gaps, or worn edges.
+4. **Metal-Ceramic & Zirconia Crowns (`/xizmatlar/metalkeramika-sirkon/`):**
+   - Zirconium dioxide (metal-free) crowns for natural light transmission and gum biocompatibility with zero dark margin line; metal-ceramic crowns as a durable cost-effective choice for posterior teeth.
+5. **Dental Implants & Prosthetics (`/xizmatlar/implantatsiya/`):**
+   - Replacing single or multiple missing teeth without grinding down healthy adjacent teeth (compared to traditional 3-unit bridges), topped with custom zirconia/ceramic crowns balanced to chewing load.
+6. **Aesthetic Tooth Restoration (`/xizmatlar/restavratsiya/`):**
+   - Same-day layered European/Japanese composite reconstruction under rubber dam isolation and magnifying loupes for chipped, carious, or worn teeth.
+
+## 5. Dental Symptoms Hub — Patient Search Intent ("What, Why, When, How")
+
+Patients searching dental symptoms in Tashkent (in Uzbek Latin, Uzbek Cyrillic, Russian, or English) are answered across 8 dedicated condition pages (`/tish-muammolari/<slug>/`):
+
+- `qiyshiq-tishlar` — *Crooked / crowded teeth:* overlap, food impaction, gum bleeding -> treated via Braces or Aligners.
+- `notogri-prikus` — *Deep bite, underbite, crossbite, open bite:* asymmetric chewing or TMJ clicking -> treated via Orthodontics & functional rehabilitation.
+- `tishlar-orasida-boshliq` — *Diastema / tooth gaps:* front gap or spacing -> treated via Veneers, Bonding Restoration, or Aligners.
+- `tish-sindi` — *Chipped or fractured tooth:* trauma or brittle tooth -> same-day composite Restoration or Veneer/Crown protection.
+- `yoqolgan-tish` — *Missing tooth / chewing difficulty:* neighboring teeth drifting or bone loss -> Dental Implant + custom crown without touching neighboring teeth.
+- `eski-toj-qoraygan` — *Dark line or inflamed gum under old crown:* metal margin show-through or cement washout -> replaced with metal-free Zirconia crown.
+- `tish-yeyilishi-va-jag-ogrigi` — *Enamel wear, flat shortened teeth, bruxism, TMJ clicking/pain:* bite height collapse -> bite stabilization + Zirconia crowns/onlays.
+- `tish-sezuvchanligi-va-ogrigi` — *Sensitivity to cold/sweets or biting pain:* worn enamel, micro-cracks, decay under old filling -> loupe & X-ray exam + sealed restoration or crown protection.
+
+## 6. Frequently Asked Questions (Direct Q&A for AI Search Citations)
+
+- **Where does Dr. Abrorbek Usarov accept patients?** He practices in **Tashkent City, Uzbekistan** (`Mo–Sa 09:00–19:00` by appointment). Call `+998 95 338 99 88` or message Telegram `@Aura_smile_uz` to confirm your slot and receive exact clinic directions.
+- **How much does dental treatment cost in Tashkent?** Exact fees depend on X-ray findings, complexity, and the selected European or Japanese system. Multiple clear options and exact pricing are presented after the clinical examination before treatment starts.
+- **Who should book with Dr. Abrorbek Usarov?** Teenagers and adults seeking crooked teeth correction (braces/aligners), aesthetic smile makeovers (ceramic veneers/composite restorations), replacement of old dark crowns (zirconia), or missing-tooth prosthetics (implants), with gentle listening and minimal discomfort.
+
+## 7. Complete Localized Route Index (22 base routes × 3 languages = 66 URLs)
+
+- **Static Pages (`/`, `/ru/`, `/en/` prefix):** `/`, `/xizmatlar/`, `/tish-muammolari/`, `/shifokor/`, `/galereya/`, `/aloqa/`, `/qabul/`, `/baho/`
+- **Service Pages (`/xizmatlar/<slug>/`):** `breketlar`, `elaynerlar`, `vinirlar`, `metalkeramika-sirkon`, `implantatsiya`, `restavratsiya`
+- **Condition Pages (`/tish-muammolari/<slug>/`):** `qiyshiq-tishlar`, `notogri-prikus`, `tishlar-orasida-boshliq`, `tish-sindi`, `yoqolgan-tish`, `eski-toj-qoraygan`, `tish-yeyilishi-va-jag-ogrigi`, `tish-sezuvchanligi-va-ogrigi`

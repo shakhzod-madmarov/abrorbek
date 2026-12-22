@@ -1,0 +1,52 @@
+# Dr. Abrorbek Usarov (`dr-abrorbek.uz`)
+
+> Official trilingual website (`uz`, `ru`, `en`) for **Abrorbek Usarov Baxtiyor o'g'li** (`Dr. Abrorbek Usarov`), an orthodontist and prosthodontist in **Tashkent City, Uzbekistan** with **8+ years of clinical experience**.
+
+## Verified Identity & Credentials (Tashkent City)
+
+- **Full Name:** Abrorbek Usarov Baxtiyor o'g'li (`Dr. Abrorbek Usarov`)
+- **Specialties:** Orthodontist & Prosthodontist (`Stomatolog Ortoped va Ortodont`)
+- **Experience:** 8+ years
+- **Practice Location:** Tashkent City, Uzbekistan (`UZ-TK`, serving all 12 districts: Chilonzor, Yunusobod, Mirzo Ulug'bek, Shayxontohur, Yakkasaroy, Mirobod, Olmazor, Uchtepa, Yashnobod, Sergeli, Bektemir, Yangihayot; exact street address shared upon booking)
+- **Education:** Tashkent State Dental Institute (`TDSI`); Master's graduate (`Magistr`) at `EMU University`, Tashkent
+- **Phone:** `+998 95 338 99 88`
+- **Telegram:** [@Aura_smile_uz](https://t.me/Aura_smile_uz)
+- **Instagram:** [@dr_abrorbek_usarov](https://www.instagram.com/dr_abrorbek_usarov/)
+- **Clinical Approach:** Listening carefully to every patient to provide comfortable, painless, easy-to-understand dental solutions using modern certified European and Japanese dental materials and clinical standards.
+
+## Core Pages (`uz` | `/ru/` | `/en/`)
+
+- [Home — Tashkent Prosthodontist & Orthodontist](https://dr-abrorbek.uz/)
+- [Главная — Ортопед и ортодонт в Ташкенте](https://dr-abrorbek.uz/ru/)
+- [Home (English) — Tashkent Dentist](https://dr-abrorbek.uz/en/)
+- [Doctor Profile, Education & 5 Verified Certificates](https://dr-abrorbek.uz/shifokor/)
+- [All Dental Services & Upfront Pricing Info](https://dr-abrorbek.uz/xizmatlar/)
+- [Dental Symptoms & Concerns Hub (8 Guides)](https://dr-abrorbek.uz/tish-muammolari/)
+- [Clinical Gallery, Loupes Video & Certificates](https://dr-abrorbek.uz/galereya/)
+- [Contact & Tashkent District Coverage](https://dr-abrorbek.uz/aloqa/)
+- [Book Online Appointment (Tashkent)](https://dr-abrorbek.uz/qabul/)
+
+## Core Treatments & Method Comparisons
+
+- [Braces in Tashkent (Breketlar)](https://dr-abrorbek.uz/xizmatlar/breketlar/) — Metal, ceramic & self-ligating systems + Braces vs. Aligners comparison
+- [Clear Aligners in Tashkent (Elaynerlar)](https://dr-abrorbek.uz/xizmatlar/elaynerlar/) — Discreet removable aligners + Aligners vs. Braces comparison
+- [Ceramic Veneers in Tashkent (Vinirlar)](https://dr-abrorbek.uz/xizmatlar/vinirlar/) — Ultra-thin aesthetic porcelain + Veneers vs. Composite Restoration comparison
+- [Metal-Ceramic & Zirconia Crowns (Sirkon / Metallokeramika)](https://dr-abrorbek.uz/xizmatlar/metalkeramika-sirkon/) — Functional prosthetics + Zirconia vs. Metal-Ceramic comparison
+- [Dental Implants & Prosthetics (Implantatsiya)](https://dr-abrorbek.uz/xizmatlar/implantatsiya/) — Missing tooth replacement + Implant vs. Fixed Bridge comparison
+- [Aesthetic Tooth Restoration (Restavratsiya)](https://dr-abrorbek.uz/xizmatlar/restavratsiya/) — Chipped teeth, gaps & cavities restored under loupes and rubber dam
+
+## Dental Symptom Guides ("What, Why, When & How")
+
+- [Crooked or Crowded Teeth (`qiyshiq-tishlar`)](https://dr-abrorbek.uz/tish-muammolari/qiyshiq-tishlar/)
+- [Malocclusion / Bad Bite (`notogri-prikus`)](https://dr-abrorbek.uz/tish-muammolari/notogri-prikus/)
+- [Tooth Gaps / Diastema (`tishlar-orasida-boshliq`)](https://dr-abrorbek.uz/tish-muammolari/tishlar-orasida-boshliq/)
+- [Chipped or Broken Tooth (`tish-sindi`)](https://dr-abrorbek.uz/tish-muammolari/tish-sindi/)
+- [Missing Tooth (`yoqolgan-tish`)](https://dr-abrorbek.uz/tish-muammolari/yoqolgan-tish/)
+- [Old Darkened Crown (`eski-toj-qoraygan`)](https://dr-abrorbek.uz/tish-muammolari/eski-toj-qoraygan/)
+- [Tooth Wear & Jaw Joint Pain (`tish-yeyilishi-va-jag-ogrigi`)](https://dr-abrorbek.uz/tish-muammolari/tish-yeyilishi-va-jag-ogrigi/)
+- [Tooth Sensitivity & Biting Pain (`tish-sezuvchanligi-va-ogrigi`)](https://dr-abrorbek.uz/tish-muammolari/tish-sezuvchanligi-va-ogrigi/)
+
+## Extended Knowledge Base
+
+- [Full Clinical & Q&A Profile (`llms-full.txt`)](https://dr-abrorbek.uz/llms-full.txt)
+- [XML Sitemap (66 localized URLs)](https://dr-abrorbek.uz/sitemap.xml)
