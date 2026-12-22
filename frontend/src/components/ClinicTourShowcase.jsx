@@ -54,7 +54,7 @@ export const ClinicTourShowcase = () => {
             imageClassName="aspect-[4/3] lg:aspect-auto lg:min-h-0 lg:flex-1"
           />
           <div className="grid grid-cols-2 gap-5">
-            {rooms.map((room) => (
+            {rooms.slice(0, 4).map((room) => (
               <RoomPhoto
                 key={room.id}
                 room={room}

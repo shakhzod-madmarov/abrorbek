@@ -62,4 +62,22 @@ export const BOOKING_SERVICES = [
       en: "Aesthetic restoration",
     },
   },
+  {
+    id: "osstem-3d-rentgen",
+    durationMin: 20,
+    title: {
+      uz: "OSSTEM 3D Rentgen (KT / OPG / TRG)",
+      ru: "OSSTEM 3D-рентген (КТ / ОПТГ / ТРГ)",
+      en: "OSSTEM 3D CBCT & X-ray",
+    },
+  },
+  {
+    id: "zoom-4-oqartirish",
+    durationMin: 60,
+    title: {
+      uz: "Zoom 4 LED tish oqartirish",
+      ru: "Отбеливание зубов Zoom 4",
+      en: "Zoom 4 LED whitening",
+    },
+  },
 ];

@@ -1,9 +1,9 @@
 export const SERVICE_CATEGORIES = [
   { id: "all", label: { uz: "Barcha xizmatlar", ru: "Все услуги", en: "All treatments" } },
-  { id: "ortho", label: { uz: "Ortodontiya (Breket va Elayner)", ru: "Ортодонтия (Брекеты и элайнеры)", en: "Orthodontics (Braces & Aligners)" } },
-  { id: "prosthetics", label: { uz: "Ortopediya (Vinir va Tojlar)", ru: "Ортопедия (Виниры и коронки)", en: "Prosthodontics (Veneers & Crowns)" } },
-  { id: "implants", label: { uz: "Implantatsiya", ru: "Имплантация", en: "Implants" } },
-  { id: "restoration", label: { uz: "Restavratsiya", ru: "Реставрация", en: "Restoration" } },
+  { id: "ortho", label: { uz: "Ortodontiya", ru: "Ортодонтия", en: "Orthodontics" } },
+  { id: "prosthetics", label: { uz: "Ortopediya va Restavratsiya", ru: "Ортопедия и реставрация", en: "Prosthodontics & Implants" } },
+  { id: "diagnostics", label: { uz: "3D Rentgen (OSSTEM)", ru: "3D-рентген (OSSTEM)", en: "OSSTEM 3D X-Ray" } },
+  { id: "whitening", label: { uz: "Zoom 4 Oqartirish", ru: "Отбеливание Zoom 4", en: "Zoom 4 Whitening" } },
 ];
 
 export const SERVICES = [
@@ -423,7 +423,7 @@ export const SERVICES = [
   {
     slug: "implantatsiya",
     bookingId: "implantatsiya",
-    category: "implants",
+    category: "prosthetics",
     imageKey: "implant",
     imageAlt: {
       uz: "Toshkentda tish implanti va sirkon toj — Dr. Abrorbek Usarov",
@@ -523,7 +523,7 @@ export const SERVICES = [
   {
     slug: "restavratsiya",
     bookingId: "restavratsiya",
-    category: "restoration",
+    category: "prosthetics",
     imageKey: "restoration",
     imageAlt: {
       uz: "Toshkentda tishlarni Yaponiya va Yevropa kompozitlari bilan restavratsiya qilish — Dr. Abrorbek Usarov",
@@ -588,6 +588,234 @@ export const SERVICES = [
           uz: "Oddiy plomba faqat bo'shliqni to'ldiradi va ko'pincha tekis qoladi. Restavratsiyada tishning tabiiy shakli, rangi, silliqligi va qo'shni tish bilan zich tegishi tiklanadi.",
           ru: "Обычная пломба лишь закрывает полость. Реставрация восстанавливает природную анатомию, прозрачность эмали и правильный контактный пункт.",
           en: "Basic fillings simply plug a cavity. Restoration recreates natural anatomy, natural shade layers, and tight contacts to protect gums and bite.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "osstem-3d-rentgen",
+    bookingId: "osstem-3d-rentgen",
+    category: "diagnostics",
+    featuredGroup: "tech",
+    imageKey: "cbct",
+    imageAlt: {
+      uz: "Toshkentda OSSTEM 3D CBCT kompyuter tomografiyasi, panoramik OPG va TRG rentgen apparati — Dr. Abrorbek Usarov",
+      ru: "3D-томограф OSSTEM (КТ, ОПТГ, ТРГ) в Ташкенте — Dr. Abrorbek Usarov",
+      en: "OSSTEM 3D CBCT, panoramic OPG, and cephalometric imaging scanner in Tashkent",
+    },
+    shortTitle: { uz: "OSSTEM 3D Rentgen", ru: "3D-рентген OSSTEM", en: "OSSTEM 3D X-Ray" },
+    title: {
+      uz: "OSSTEM 3D Rentgen (KT, OPG, TRG)",
+      ru: "OSSTEM 3D-рентген (КТ, ОПТГ, ТРГ)",
+      en: "OSSTEM 3D CBCT & TRG Diagnostics",
+    },
+    shortDesc: {
+      uz: "Past dozali 3-in-1 raqamli diagnostika: 10 soniyada 3D kompyuter tomografiyasi (50–80 mkm), panoramik OPG va breketlar uchun TRG tasvir.",
+      ru: "Цифровая диагностика 3-в-1 со сниженной нагрузкой: 3D КТ за 10 секунд (50–80 мкм), ОПТГ и ортодонтический снимок ТРГ в Ташкенте.",
+      en: "Low-dose 3-in-1 imaging (~10s scan, 50–80 µm resolution) in Tashkent: 3D CBCT, panoramic OPG, and cephalometric TRG for braces & implants.",
+    },
+    overview: {
+      uz: "Aniq davolash rejasi to'g'ri tashxisdan boshlanadi. Klinikamizdagi zamonaviy Janubiy Koreya OSSTEM 3-in-1 apparati bir qurilmada uchta asosiy tekshiruvni bajaradi: 3D kompyuter tomografiyasi (CBCT), panoramik OPG va ortodontik telerentgenogramma (TRG). Taxminan 10 soniyalik skanerlash va 50–80 mikrometr aniqlikdagi 3D model implant qo'yishda nerv kanali hamda suyak qalinligini millimetrigacha ko'rish, breket va elaynerlarda esa jag' nisbatini aniq hisoblash imkonini beradi. Metal Artifact Reduction (MAR) algoritmi eski metall toj va plombalar atrofidagi shu'lalarni tozalaydi, past dozali protokol esa bemor xavfsizligini ta'minlaydi.",
+      ru: "Точное лечение начинается с достоверной диагностики. Система OSSTEM 3-в-1 объединяет 3D компьютерную томографию (CBCT), панорамный снимок (ОПТГ) и боковую телерентгенограмму (ТРГ) для ортодонта. Быстрое сканирование (~10 секунд) с разрешением 50–80 мкм и сниженной дозой облучения позволяет точно оценить толщину кости и расположение нервов перед имплантацией, рассчитать углы прикуса перед брекетами и обнаружить скрытые очаги под старыми коронками без бликов (благодаря MAR).",
+      en: "Accurate treatment begins with clear diagnostics. The OSSTEM 3-in-1 digital imaging unit performs low-dose 3D Cone Beam CT (CBCT), 2D panoramic OPG, and lateral cephalometric scans (TRG) in roughly 10 seconds at 50–80 µm resolution. Metal Artifact Reduction (MAR) clears scattering around existing crowns and fillings, letting Dr. Abrorbek map nerve canals and bone volume before implants and measure jaw angles before braces or aligners.",
+    },
+    duration: { uz: "10 soniya skan • 10–15 daq tahlil", ru: "10 сек скан • 10–15 мин разбор", en: "10s scan • 10–15 min review" },
+    anesthesia: { uz: "To'liq noinvaziv va og'riqsiz", ru: "Бесконтактно и без боли", en: "Non-invasive & painless" },
+    warrantyNote: { uz: "Past doza • MAR texnologiyasi", ru: "Низкая доза • Фильтр MAR", en: "Low-dose protocol • MAR" },
+    protocols: [
+      {
+        title: { uz: "Qulay joylashish va tezkor skan", ru: "Точная укладка и скан за ~10 сек", en: "Guided positioning & 10s scan" },
+        desc: {
+          uz: "Bemor ochiq apparatda qulay joylashtiriladi. Atigi ~10 soniya ichida harakat xatosiz aniq 3D KT, OPG yoki TRG tasvir olinadi.",
+          ru: "Открытая конструкция без замкнутого пространства. Сканирование занимает около 10 секунд, исключая смазывание кадра.",
+          en: "Open standing or seated positioning takes only ~10 seconds per scan, minimizing motion blur and anxiety.",
+        },
+      },
+      {
+        title: { uz: "MAR va 50–80 mkm 3D tahlil", ru: "3D-анализ (50–80 мкм) с фильтром MAR", en: "50–80 µm 3D review with MAR" },
+        desc: {
+          uz: "Eski metall tojlar va plombalarning shu'lasi yumshatilib, ildiz kanallari, kistalar, gaymor bo'shlig'i va jag' bo'g'imi tiniq tekshiriladi.",
+          ru: "Алгоритм MAR убирает артефакты от металла — врач чётко видит каналы корней, кисты, гайморовы пазухи и сустав челюсти.",
+          en: "MAR clears metal scattering so root canals, hidden inflammation, sinus boundaries, and jawbone thickness are evaluated clearly.",
+        },
+      },
+      {
+        title: { uz: "Bemor bilan birgalikda rejani ko'rish", ru: "Совместный разбор 3D-снимка", en: "Shared visual treatment plan" },
+        desc: {
+          uz: "Ekran orqali tish va suyagingiz holati sizga tushunarli tilda ko'rsatiladi va davolash bosqichlari kelishiladi.",
+          ru: "На экране врач наглядно показывает состояние корней и кости и вместе с вами утверждает понятный план лечения.",
+          en: "You view your 3D scan on screen alongside clear explanations so every treatment step is transparent before you decide.",
+        },
+      },
+    ],
+    comparison: {
+      title: { uz: "Qaysi rentgen tekshiruvi qachon kerak?", ru: "Какой снимок выбрать: прицельный, ОПТГ или 3D КТ?", en: "Dental X-ray types compared" },
+      columns: [
+        { uz: "Tekshiruv turi", ru: "Тип снимка", en: "Imaging type" },
+        { uz: "Nimani ko'rsatadi", ru: "Что показывает", en: "What it reveals" },
+        { uz: "Qachon tavsiya etiladi", ru: "Когда необходим", en: "Best used for" },
+      ],
+      rows: [
+        [
+          { uz: "2D Panoramik (OPG)", ru: "ОПТГ (панорама)", en: "2D Panoramic (OPG)" },
+          { uz: "Barcha tishlar va jag'larning umumiy tekis tasviri", ru: "Общая плоская картина всех зубов и зачатков", en: "Flat overview of all teeth & jawbones" },
+          { uz: "Birlamchi ko'rik, aql tishlari va umumiy holatni baholash", ru: "Первичный осмотр и оценка общих изменений", en: "Initial screening & wisdom tooth review" },
+        ],
+        [
+          { uz: "TRG (Sefalometriya)", ru: "ТРГ (телерентгенограмма)", en: "Cephalometric (TRG)" },
+          { uz: "Jag'larning profil burchagi va tish o'qlari nisbati", ru: "Профиль челюстей, углы наклона зубов и прикус", en: "Side-profile skeletal & tooth angles" },
+          { uz: "Breket va elayner o'rnatishdan oldin aniq ortodontik hisob", ru: "Обязательный расчёт перед брекетами и элайнерами", en: "Mandatory orthodontic calculation pre-braces" },
+        ],
+        [
+          { uz: "OSSTEM 3D KT (CBCT)", ru: "3D-томография OSSTEM (КЛКТ)", en: "OSSTEM 3D CBCT" },
+          { uz: "Suyak kengligi, nerv kanali va ildizlar 3 o'lchamda", ru: "Объёмная модель кости, каналов и нервов в 3D", en: "True 3D depth of bone, canals & nerve paths" },
+          { uz: "Implantatsiya, murakkab kanal davolash va eski toj tahlili", ru: "Имплантация, сложные каналы, кисты и протезирование", en: "Implant planning, hidden fractures & crowns" },
+        ],
+      ],
+    },
+    indications: [
+      { uz: "Breket va elayner o'rnatishdan oldin aniq ortodontik tahlil (TRG + OPG)", ru: "Расчёт прикуса (ТРГ и ОПТГ) перед установкой брекетов или элайнеров", en: "Pre-orthodontic TRG & OPG analysis before braces or aligners" },
+      { uz: "Tish implanti oldidan suyak hajmi va nerv masofasini o'lchash", ru: "3D-замеры кости и расстояния до нерва перед имплантацией", en: "Bone volume and nerve mapping prior to dental implants" },
+      { uz: "Eski tojlar va plombalar ostida yashirin yallig'lanishni aniqlash", ru: "Поиск скрытого воспаления или кист под старыми пломбами и коронками", en: "Detecting hidden inflammation under aging crowns or fillings" },
+      { uz: "Aql tishlari joylashuvi va chaynash bo'g'imi (VMNS) diagnostikasi", ru: "Оценка положения зубов мудрости и сустава челюсти", en: "Impacted wisdom teeth and jaw joint assessment" },
+    ],
+    faqs: [
+      {
+        question: { uz: "OSSTEM 3D KT rentgen nurlanishi sog'liqqa xavflimi?", ru: "Опасна ли доза облучения при 3D КТ на аппарате OSSTEM?", en: "Is OSSTEM 3D CBCT radiation safe?" },
+        answer: {
+          uz: "Zamonaviy OSSTEM 3D tomografi past dozali rejimda atigi ~10 soniya ishlaydi — uning nurlanishi oddiy tibbiy KT ga qaraganda bir necha barobar kam bo'lib, diagnostika uchun xavfsiz darajada.",
+          ru: "Цифровой томограф OSSTEM работает в низкодозовом режиме всего около 10 секунд — лучевая нагрузка в разы ниже медицинской КТ и безопасна для плановой диагностики.",
+          en: "Digital OSSTEM CBCT uses an optimized low-dose ~10-second scan — far lower exposure than medical CT scans and safe for routine dental planning.",
+        },
+      },
+      {
+        question: { uz: "Breket qo'yishdan oldin TRG va OPG nega kerak?", ru: "Зачем перед брекетами нужны и ОПТГ, и ТРГ?", en: "Why do I need OPG and TRG before braces or aligners?" },
+        answer: {
+          uz: "OPG tish ildizlari va aql tishlari holatini, TRG esa yuqori va pastki jag'lar burchagi hamda yuz profili nisbatini ko'rsatadi — busiz tishlarni xavfsiz harakatlantirish rejasi aniq bo'lmaydi.",
+          ru: "ОПТГ показывает здоровье корней и зубов мудрости, а боковая ТРГ позволяет ортодонту математически точно рассчитать углы наклона зубов и движение челюстей.",
+          en: "OPG verifies root health and wisdom teeth while lateral TRG lets your orthodontist calculate jaw proportions and safe tooth-movement angles.",
+        },
+      },
+      {
+        question: { uz: "3D rentgen natijasi necha daqiqada tayyor bo'ladi?", ru: "Как быстро выдаются результаты 3D-снимка?", en: "How quickly are 3D scan results ready?" },
+        answer: {
+          uz: "Tasvir olingandan so'ng 2–3 daqiqa ichida shifokor kompyuterida 3D formatda ochiladi va siz bilan birgalikda tahlil qilinadi.",
+          ru: "Снимок появляется в программе сразу через 2–3 минуты — доктор тут же проводит разбор и объясняет дальнейшие шаги.",
+          en: "Reconstructions load in 2–3 minutes so Dr. Abrorbek can review your 3D imaging with you immediately during the same visit.",
+        },
+      },
+    ],
+  },
+  {
+    slug: "zoom-4-oqartirish",
+    bookingId: "zoom-4-oqartirish",
+    category: "whitening",
+    featuredGroup: "tech",
+    imageKey: "whitening",
+    imageAlt: {
+      uz: "Toshkentda Zoom 4 sovuq LED chiroq bilan tishlarni xavfsiz oqartirish — Dr. Abrorbek Usarov",
+      ru: "Безопасное LED-отбеливание зубов Zoom 4 в Ташкенте — Dr. Abrorbek Usarov",
+      en: "Safe Zoom 4 cold-LED teeth whitening unit in Tashkent",
+    },
+    shortTitle: { uz: "Zoom 4 Oqartirish", ru: "Отбеливание Zoom 4", en: "Zoom 4 Whitening" },
+    title: {
+      uz: "Zoom 4 tish oqartirish",
+      ru: "Отбеливание зубов Zoom 4",
+      en: "Zoom 4 LED Teeth Whitening",
+    },
+    shortDesc: {
+      uz: "Sovuq LED yorug'lik va ACP himoya geli bilan emalga zarar bermasdan 1 tashrifda (45–60 daq) tishlarni 4–8 tongacha tabiiy oqartirish.",
+      ru: "Бережное осветление эмали на 4–8 тонов за 1 визит (45–60 мин) холодным LED-светом Zoom 4 с защитным минеральным гелем ACP в Ташкенте.",
+      en: "Brighten natural enamel 4–8 shades in a single 45–60 min Tashkent visit using cold 400–505 nm LED light and soothing ACP remineralizing gel.",
+    },
+    overview: {
+      uz: "Zoom 4 — zamonaviy klinik tish oqartirish tizimi bo'lib, eski issiq lampalardan farqli ravishda sovuq ko'k LED yorug'lik (400–505 nm) bilan ishlaydi. Shu bois tish nervi (pulpa) qizib ketmaydi va sezuvchanlik xavfi minimal bo'ladi. Muolajadan oldin milklar maxsus yorug'likda qotuvchi himoya to'sig'i (LiquiDam) bilan to'liq berkitiladi, oqartirish yakunida esa tishlar yuzasiga ACP (amorf kalsiy fosfat) geli surtilib emal minerallari va silliqligi tiklanadi. Qahva, choy, tamaki va vaqt o'tishi bilan to'plangan pigmentlar bir tashrifda 4–8 tongacha tabiiy ravishda ochartiriladi.",
+      ru: "Zoom 4 — современная система профессионального отбеливания с холодным LED-светом (400–505 нм). В отличие от старых тепловых ламп, она не перегревает пульпу зуба и позволяет гибко регулировать мощность. Перед сеансом дёсны надёжно изолируются жидким коффердамом, а после осветления на 4–8 тонов зубы покрываются гелем с аморфным фосфатом кальция (ACP) для реминерализации эмали и снижения чувствительности.",
+      en: "Zoom 4 delivers predictable in-office tooth brightening using cold 400–505 nm LED light rather than high-heat lamps, avoiding pulp overheating and minimizing post-visit zings. Gums are completely shielded with a liquid barrier before light-activated gel gently breaks down coffee, tea, and aging stains in 45–60 minutes, followed by Amorphous Calcium Phosphate (ACP) gel to seal enamel tubules and restore glossy smoothness.",
+    },
+    duration: { uz: "45–60 daq (1 tashrif)", ru: "45–60 мин (1 визит)", en: "45–60 min (1 visit)" },
+    anesthesia: { uz: "Og'riqsiz • 3 quvvat rejimi", ru: "Комфортно • 3 режима мощности", en: "Gentle • 3 LED intensity modes" },
+    warrantyNote: { uz: "Sovuq LED + ACP emal himoyasi", ru: "Холодный LED + защита эмали ACP", en: "Cold LED + ACP enamel care" },
+    protocols: [
+      {
+        title: { uz: "Ko'rik, rang aniqlash va milk izolyatsiyasi", ru: "Подготовка и защита дёсен", en: "Shade check & gum shielding" },
+        desc: {
+          uz: "VITA shkalasi bo'yicha boshlang'ich rang qayd etiladi, emal butunligi tekshiriladi va milklar suyuq himoya to'sig'i bilan to'liq yopiladi.",
+          ru: "Фиксируется исходный оттенок по шкале VITA, проверяется эмаль и наносится защитный барьер на десну.",
+          en: "Current shade is recorded on the VITA scale, enamel health is verified, and gums are shielded cleanly.",
+        },
+      },
+      {
+        title: { uz: "Sovuq LED (400–505 nm) seanslari", ru: "Активация холодным LED-светом", en: "Adjustable cold-LED cycles" },
+        desc: {
+          uz: "Tishlarga oqartiruvchi gel surtilib, bemor sezuvchanligiga mos quvvatda 15 daqiqalik sovuq LED sikllari o'tkaziladi.",
+          ru: "Гель мягко расщепляет пигменты внутри дентина за 3–4 цикла по 15 минут без перегрева тканей зуба.",
+          en: "Light-activated gel targets internal stain molecules over gentle 15-minute cold-LED cycles customized to your comfort.",
+        },
+      },
+      {
+        title: { uz: "ACP mineralizatsiya va rang barqarorligi", ru: "Реминерализация гелем ACP", en: "ACP remineralizing finish" },
+        desc: {
+          uz: "Seans yakunida ACP (amorf kalsiy fosfat) geli emal teshikchalarini yopadi va natijani uzoq saqlash bo'yicha 'oq parhez' tavsiya qilinadi.",
+          ru: "После процедуры эмаль укрепляется составом ACP, закрывающим микропоры, и выдаётся памятка по уходу.",
+          en: "Soothing ACP gel seals microscopic enamel pores, followed by simple aftercare guidance to lock in brightness.",
+        },
+      },
+    ],
+    comparison: {
+      title: { uz: "AirFlow chistka, Zoom 4 yoki Vinir — qaysi biri kerak?", ru: "Профгигиена, Zoom 4 или виниры — что выбрать?", en: "Polishing vs. Zoom 4 vs. Veneers" },
+      columns: [
+        { uz: "Usul", ru: "Метод", en: "Option" },
+        { uz: "Nima beradi", ru: "Результат", en: "What it changes" },
+        { uz: "Kimlarga mos", ru: "Кому подходит", en: "Best suited for" },
+      ],
+      rows: [
+        [
+          { uz: "Professional tozalash (Chistka)", ru: "Профессиональная гигиена", en: "Dental hygiene cleaning" },
+          { uz: "Tish toshlari va tashqi dog'larni ketkazib, o'z rangini ochadi", ru: "Убирает камень и внешний налёт до родного оттенка", en: "Removes tartar & surface stains" },
+          { uz: "Oqartirishdan oldin har bir bemor uchun birinchi qadam", ru: "Обязательный первый этап перед любым отбеливанием", en: "Essential preparation before whitening" },
+        ],
+        [
+          { uz: "Zoom 4 LED Oqartirish", ru: "Отбеливание Zoom 4 LED", en: "Zoom 4 Cold-LED Whitening" },
+          { uz: "O'z tabiiy tishingizni ichki qatlamdan 4–8 tonga oqartiradi", ru: "Осветляет природную эмаль на 4–8 тонов без обточки", en: "Brightens healthy enamel 4–8 shades" },
+          { uz: "Sog'lom, tekis shakldagi tishlarni tabiiy oqartirmoqchi bo'lganlarga", ru: "Тем, кто хочет осветлить свои здоровые зубы", en: "Healthy teeth with coffee/tea/age stains" },
+        ],
+        [
+          { uz: "Keramik Vinirlar", ru: "Керамические виниры", en: "Porcelain Veneers" },
+          { uz: "Rang bilan birga tish shakli va bo'shliqni ham doimiy o'zgartiradi", ru: "Меняют одновременно цвет, форму зубов и убирают щели", en: "Redesigns tooth shape, gaps & shade permanently" },
+          { uz: "Old tishlarda plomba, siniq, bo'shliq yoki tetratsiklin rangi bo'lsa", ru: "При сколах, пломбах на передних зубах или стойком дисколорите", en: "Teeth with front fillings, chips, gaps or deep discoloration" },
+        ],
+      ],
+    },
+    indications: [
+      { uz: "Qahva, choy yoki tamaki sababli tishlarning sarg'ayishi", ru: "Потемнение эмали от кофе, чая или курения", en: "Yellowing from coffee, tea, or lifestyle staining" },
+      { uz: "Tishlarni charxlamasdan tabiiy ravishda 4–8 tonga oqartirish istagi", ru: "Желание осветлить здоровые зубы без виниров и обточки", en: "Brightening healthy natural teeth without veneers" },
+      { uz: "Breket olingandan keyin tabassum rangini yangilash", ru: "Обновление оттенка улыбки после снятия брекетов", en: "Refreshing smile brightness after braces removal" },
+      { uz: "Tadbir yoki to'ydan oldin tezkor 1 tashriflik natija", ru: "Быстрый эстетический результат за 1 час перед важным событием", en: "Single-visit smile brightening before special events" },
+    ],
+    faqs: [
+      {
+        question: { uz: "Zoom 4 oqartirish tish emaliga zarar yetkazmaydimi?", ru: "Не портит ли Zoom 4 зубную эмаль?", en: "Does Zoom 4 damage tooth enamel?" },
+        answer: {
+          uz: "Yo'q. Sovuq LED yorug'lik emalni eritmaydi, balki dentin qatlamidagi organik pigmentlarni parchalaydi; yakundagi ACP geli esa kaltsiy va fosfat bilan emalni mustahkamlaydi.",
+          ru: "Нет. Холодный свет разрушает только органические пигменты, не меняя структуру эмали, а финальный гель ACP восполняет минералы.",
+          en: "No. Cold LED targets organic stain molecules without eroding enamel structure, and post-treatment ACP gel replenishes calcium and phosphate.",
+        },
+      },
+      {
+        question: { uz: "Old tishdagi plomba yoki vinir ham oqaradimi?", ru: "Отбелятся ли пломбы, виниры или коронки?", en: "Do fillings, veneers, or crowns whiten too?" },
+        answer: {
+          uz: "Yo'q — oqartiruvchi gel faqat tabiiy tish emaliga ta'sir qiladi. Agar old tishda eski plomba bo'lsa, oqartirishdan 10–14 kun o'tib plomba yangi oq rangga moslab almashtiriladi.",
+          ru: "Нет, гель осветляет только живую эмаль. Если на переднем зубе есть пломба, её при необходимости меняют через 10–14 дней под новый оттенок.",
+          en: "No — whitening only brightens natural enamel. Any visible old front fillings can be matched to your brighter shade 10–14 days afterward.",
+        },
+      },
+      {
+        question: { uz: "Natija qancha vaqt saqlanadi?", ru: "Сколько держится эффект после Zoom 4?", en: "How long do Zoom 4 results last?" },
+        answer: {
+          uz: "Yaxshi gigiyena va muntazam chistka bilan natija o'rtacha 1.5 yildan 3 yilgacha saqlanadi; birinchi 48 soatda bo'yovchi ichimliklardan saqlanish muhim.",
+          ru: "При регулярной гигиене эффект сохраняется от 1,5 до 3 лет; в первые 48 часов важно соблюдать «белую диету».",
+          en: "Results typically last 1.5–3 years with normal brushing and routine cleanings, especially when avoiding dark staining drinks during the first 48 hours.",
         },
       },
     ],

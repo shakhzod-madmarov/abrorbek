@@ -192,6 +192,30 @@ export const DOCTOR = {
   technologies: [
     {
       name: {
+        uz: "OSSTEM 3D Rentgen (CBCT / OPG / TRG)",
+        ru: "3D-томограф OSSTEM (КТ / ОПТГ / ТРГ)",
+        en: "OSSTEM 3D CBCT & Cephalometric X-Ray",
+      },
+      detail: {
+        uz: "3-in-1 raqamli diagnostika (~10 soniyada skanerlash, 50–80 mkm aniqlik, past rentgen dozasi). Breket/elayner uchun TRG va implant uchun suyak-nerv 3D xaritasi.",
+        ru: "Диагностика 3-в-1 (сканирование ~10 сек, точность 50–80 мкм, сниженная лучевая нагрузка): 3D КТ, ОПТГ и ортодонтический снимок ТРГ перед брекетами или имплантацией.",
+        en: "3-in-1 low-dose imaging (~10s scan, 50–80 µm resolution): 3D CBCT, panoramic OPG, and orthodontic cephalometry (TRG) for braces, aligners, and implant planning.",
+      },
+    },
+    {
+      name: {
+        uz: "Zoom 4 sovuq LED oqartirish va ACP himoya",
+        ru: "Холодное LED-отбеливание Zoom 4 + ACP",
+        en: "Zoom 4 Cold-LED Whitening + ACP",
+      },
+      detail: {
+        uz: "400–505 nm sovuq ko'k LED yorug'lik nervni qizdirmasdan tishni 1 tashrifda 4–8 tongacha oqartiradi; milk LiquiDam bilan himoyalanadi, yakunda ACP gel emalni mustahkamlaydi.",
+        ru: "Холодный LED-спектр 400–505 нм осветляет эмаль на 4–8 тонов без перегрева пульпы; десна защищается коффердамом, а гель ACP снижает чувствительность.",
+        en: "Cold 400–505 nm LED light brightens enamel 4–8 shades in one visit without overheating pulp; gums are shielded and ACP remineralizing gel protects enamel.",
+      },
+    },
+    {
+      name: {
         uz: "Stomatologik lupa bilan aniq nazorat",
         ru: "Оптическое увеличение (бинокуляры)",
         en: "Dental magnifying loupes",
@@ -216,18 +240,6 @@ export const DOCTOR = {
     },
     {
       name: {
-        uz: "Ortodontiyada raqamli tahlil",
-        ru: "Цифровое планирование прикуса",
-        en: "Digital orthodontic planning",
-      },
-      detail: {
-        uz: "Breket yoki elayner o'rnatishdan oldin tishlar va jag' nisbati aniq hisoblanadi — muddat va kutilayotgan natija oldindan ko'rsatiladi.",
-        ru: "До фиксации брекетов или элайнеров проводится расчёт снимков и моделей — вы заранее видите этапы, сроки и результат.",
-        en: "Before braces or aligners, X-rays and arch proportions are analyzed digitally so timeline and expected outcomes are clear upfront.",
-      },
-    },
-    {
-      name: {
         uz: "Kofferdam (rezina to'siq) izolatsiyasi",
         ru: "Изоляция коффердамом",
         en: "Rubber dam isolation",
@@ -248,18 +260,6 @@ export const DOCTOR = {
         uz: "Har bir toj, vinir yoki implant ustidagi tish chaynash yuklamasiga moslab qo'yiladi — chaynash qulay va charchoqsiz bo'ladi.",
         ru: "Каждая коронка, винир и протез на импланте моделируется с учётом жевательной нагрузки — без дискомфорта и перегрузки.",
         en: "Every crown, veneer, and implant restoration is balanced to your natural bite for effortless, comfortable chewing.",
-      },
-    },
-    {
-      name: {
-        uz: "Shaffof reja va bosqichma-bosqich aloqa",
-        ru: "Прозрачный план и связь с врачом",
-        en: "Clear plan & continuous support",
-      },
-      detail: {
-        uz: "Ko'rikdan so'ng barcha bosqichlar, muddat va narx ochiq tushuntiriladi. Davolashdan keyin ham Telegram (@Aura_smile_uz) orqali aloqada qolamiz.",
-        ru: "После осмотра подробно объясняются все этапы, сроки и стоимость. После завершения лечения мы остаёмся на связи в Telegram (@Aura_smile_uz).",
-        en: "After examination, every step, timeline, and cost is explained openly, with ongoing follow-up via Telegram (@Aura_smile_uz).",
       },
     },
   ],

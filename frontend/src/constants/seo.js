@@ -170,14 +170,31 @@ const SERVICE_KEYWORDS = {
     ru: "реставрация зубов Ташкент, художественная реставрация передних зубов цена Ташкент, восстановление скола зуба, японские композиты",
     en: "tooth restoration Tashkent, aesthetic composite bonding Uzbekistan, chipped tooth repair Tashkent",
   },
+  "osstem-3d-rentgen": {
+    uz: "Osstem 3D rentgen Toshkent, 3D KT tishlar Toshkent, tish rentgeni narxi Toshkent, TRG rentgen breket uchun, panoramik rentgen OPG, Farhod ko'chasi 3D rentgen, 3D рентген Тошкент, ТРГ ОПТГ",
+    ru: "3D КТ зубов Ташкент, рентген зубов OSSTEM Ташкент цена, ОПТГ панорамный снимок Ташкент, ТРГ снимок для брекетов Ташкент, компьютерная томография зубов",
+    en: "Osstem 3D CBCT Tashkent, dental 3D CT scan Uzbekistan, panoramic OPG Tashkent, cephalometric TRG braces X-ray",
+  },
+  "zoom-4-oqartirish": {
+    uz: "Zoom 4 tish oqartirish Toshkent, tish oqartirish narxi Toshkent, Zoom 4 oqartirish zararlimi, sovuq LED tish oqartirish, Chilonzor Uchtepa tish oqartirish, тиш оқартириш Zoom 4 Тошкент",
+    ru: "отбеливание зубов Zoom 4 Ташкент цена, профессиональное отбеливание зубов Ташкент, холодное LED отбеливание эмали, безопасное отбеливание ACP",
+    en: "Zoom 4 teeth whitening Tashkent, LED teeth whitening cost Uzbekistan, safe enamel whitening ACP Tashkent",
+  },
 };
 
-export const getServiceHeading = (service, lang) =>
-  ({
-    uz: `Toshkentda ${service.title.uz[0].toLowerCase()}${service.title.uz.slice(1)}`,
-    ru: `${service.title.ru} в Ташкенте`,
-    en: `${service.title.en} in Tashkent`,
-  })[lang] || service.title.uz;
+export const getServiceHeading = (service, lang) => {
+  const uzTitle = service.title.uz;
+  const uzSuffix = /^(OSSTEM|Zoom)\b/.test(uzTitle)
+    ? uzTitle
+    : `${uzTitle[0].toLowerCase()}${uzTitle.slice(1)}`;
+  return (
+    {
+      uz: `Toshkentda ${uzSuffix}`,
+      ru: `${service.title.ru} в Ташкенте`,
+      en: `${service.title.en} in Tashkent`,
+    }[lang] || uzTitle
+  );
+};
 
 export const getSeoMeta = (cleanPathname = "/", lang = "uz") => {
   if (cleanPathname.startsWith("/xizmatlar/") || cleanPathname.startsWith("/services/")) {

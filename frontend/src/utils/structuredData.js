@@ -40,6 +40,8 @@ export const buildDoctorPerson = (lang = "uz") => ({
     "Zirconia Crowns",
     "Dental Implants",
     "Composite Tooth Restoration",
+    "OSSTEM 3D CBCT & Cephalometric X-Ray",
+    "Zoom 4 LED Teeth Whitening",
   ],
   sameAs: [DOCTOR.social.instagram, DOCTOR.social.telegram],
 });
@@ -146,7 +148,8 @@ export const buildDentistSchemaGraph = ({
       url: toCanonicalUrl(DOCTOR.siteUrl, "/aloqa", lang),
     })),
     amenityFeature: [
-      { "@type": "LocationFeatureSpecification", name: "Tashkent dental consultation & treatment", value: true },
+      { "@type": "LocationFeatureSpecification", name: "OSSTEM 3D CBCT, Panoramic OPG & Cephalometric TRG X-Ray", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Zoom 4 Cold-LED Teeth Whitening with ACP Gel", value: true },
       { "@type": "LocationFeatureSpecification", name: "European & Japanese dental materials", value: true },
       { "@type": "LocationFeatureSpecification", name: "Dental magnifying loupes", value: true },
       { "@type": "LocationFeatureSpecification", name: "Rubber dam isolation", value: true },

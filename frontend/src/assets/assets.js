@@ -7,6 +7,8 @@ import treatmentVeneers from "./treatment_veneers.webp";
 import treatmentCrowns from "./treatment_crowns.webp";
 import treatmentImplant from "./treatment_implant.webp";
 import treatmentRestoration from "./treatment_restoration.webp";
+import treatmentCbct from "./treatment_cbct.webp";
+import treatmentWhitening from "./treatment_whitening.webp";
 
 const thumbnails = import.meta.glob("./thumbnails/*.webp", { eager: true, import: "default" });
 
@@ -28,5 +30,7 @@ export const ASSETS = {
     crowns: treatmentCrowns,
     implant: treatmentImplant,
     restoration: treatmentRestoration,
+    cbct: treatmentCbct,
+    whitening: treatmentWhitening,
   },
 };

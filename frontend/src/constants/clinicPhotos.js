@@ -19,6 +19,14 @@ export const CLINIC_PHOTOS = {
     { w: 1280, h: 960 },
   ]),
   suite: photo("aura-smile-davolash-kabineti", [{ w: 680, h: 632 }]),
+  cbct: photo("osstem-3d-rentgen", [
+    { w: 480, h: 638 },
+    { w: 720, h: 957 },
+  ]),
+  whitening: photo("zoom-4-tish-oqartirish", [
+    { w: 480, h: 723 },
+    { w: 720, h: 1084 },
+  ]),
 };
 
 export const CLINIC_PHOTO_URLS = (siteUrl) =>

@@ -2,6 +2,7 @@ import { useId, useRef } from "react";
 import { Link } from "react-router-dom";
 import { CertificatesSection } from "../components/CertificatesSection";
 import { ClinicTourShowcase } from "../components/ClinicTourShowcase";
+import { DiagnosticsAndWhiteningSection } from "../components/DiagnosticsAndWhiteningSection";
 import { DoctorProfileSpotlight } from "../components/DoctorProfileSpotlight";
 import { FaqAccordion } from "../components/FaqAccordion";
 import { InlineBookingSection } from "../components/InlineBookingSection";
@@ -30,17 +31,17 @@ export const Home = () => {
     uz: [
       { value: "8+", label: "Yillik tajriba", accent: "text-brand-teal" },
       { value: "EMU", label: "Magistr darajasi", accent: "text-white" },
-      { value: "6", label: "Asosiy yo'nalish", accent: "text-brand-tealLight" },
+      { value: String(SERVICES.length), label: "Xizmat yo'nalishi", accent: "text-brand-tealLight" },
     ],
     ru: [
       { value: "8+", label: "Лет опыта", accent: "text-brand-teal" },
       { value: "EMU", label: "Степень магистра", accent: "text-white" },
-      { value: "6", label: "Направлений", accent: "text-brand-tealLight" },
+      { value: String(SERVICES.length), label: "Направлений", accent: "text-brand-tealLight" },
     ],
     en: [
       { value: "8+", label: "Years experience", accent: "text-brand-teal" },
       { value: "EMU", label: "Master's degree", accent: "text-white" },
-      { value: "6", label: "Core specialties", accent: "text-brand-tealLight" },
+      { value: String(SERVICES.length), label: "Treatment areas", accent: "text-brand-tealLight" },
     ],
   }[lang];
   const servicesHeadingId = useId();
@@ -230,17 +231,21 @@ export const Home = () => {
             </Link>
           </div>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {SERVICES.map((svc) => (
+            {SERVICES.filter((svc) => !svc.featuredGroup).map((svc) => (
               <ServiceCard key={svc.slug} service={svc} bookingSource="home-card" />
             ))}
           </div>
         </div>
       </section>
 
-      <SymptomIndex className="aura-cv-section bg-white" />
+      <div className="aura-cv-section">
+        <DiagnosticsAndWhiteningSection />
+      </div>
+
+      <SymptomIndex className="aura-cv-section bg-surface-mist" />
 
       <div className="aura-cv-section">
-        <CertificatesSection />
+        <CertificatesSection className="bg-white" />
       </div>
 
       <div className="aura-cv-section">

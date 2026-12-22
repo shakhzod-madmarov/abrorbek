@@ -77,26 +77,37 @@ export const Gallery = () => {
 
           {tab === "clinic" ? (
             <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-              {items.map((item, index) => (
-                <button
-                  key={item.key}
-                  type="button"
-                  onClick={() => setSelected(item)}
-                  className={`text-left ${index === 0 ? "col-span-2 lg:row-span-2" : ""}`}
-                >
-                  <img
-                    src={item.src}
-                    srcSet={item.srcSet}
-                    sizes={index === 0 ? "(min-width: 1024px) 48vw, 96vw" : "(min-width: 1024px) 23vw, 46vw"}
-                    alt={item.alt}
-                    width={item.width}
-                    height={item.height}
-                    loading="lazy"
-                    decoding="async"
-                    className="block aspect-[4/3] h-full w-full rounded-2xl bg-surface-mist object-cover"
-                  />
-                </button>
-              ))}
+              {items.map((item, index) => {
+                const spanClass =
+                  index === 0 ? "col-span-2 lg:row-span-2" : index >= 5 ? "lg:col-span-2" : "";
+                const ratioClass = index >= 5 ? "aspect-[4/3] lg:aspect-[16/10] object-[50%_38%]" : "aspect-[4/3]";
+                return (
+                  <button
+                    key={item.key}
+                    type="button"
+                    onClick={() => setSelected(item)}
+                    className={`text-left ${spanClass}`}
+                  >
+                    <img
+                      src={item.src}
+                      srcSet={item.srcSet}
+                      sizes={
+                        index === 0
+                          ? "(min-width: 1024px) 48vw, 96vw"
+                          : index >= 5
+                            ? "(min-width: 1024px) 48vw, 46vw"
+                            : "(min-width: 1024px) 23vw, 46vw"
+                      }
+                      alt={item.alt}
+                      width={item.width}
+                      height={item.height}
+                      loading="lazy"
+                      decoding="async"
+                      className={`block h-full w-full rounded-2xl bg-surface-mist object-cover ${ratioClass}`}
+                    />
+                  </button>
+                );
+              })}
             </div>
           ) : (
             <div className="mt-8 flex justify-center">

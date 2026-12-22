@@ -65,4 +65,38 @@ export const CLINIC_ROOMS = [
       en: "Ergonomic dental chair and clinical unit",
     },
   },
+  {
+    id: "osstem-cbct",
+    image: CLINIC_PHOTOS.cbct.src,
+    srcSet: CLINIC_PHOTOS.cbct.srcSet,
+    width: CLINIC_PHOTOS.cbct.width,
+    height: CLINIC_PHOTOS.cbct.height,
+    title: {
+      uz: "OSSTEM 3D Rentgen (CBCT / OPG / TRG)",
+      ru: "3D-томограф OSSTEM (КТ / ОПТГ / ТРГ)",
+      en: "OSSTEM 3D CBCT & Cephalometric X-Ray",
+    },
+    desc: {
+      uz: "Toshkentda OSSTEM 3D kompyuter tomografiyasi, panoramik OPG va ortodontik TRG rentgen apparati",
+      ru: "Цифровой 3D-томограф OSSTEM в Ташкенте для 3D КТ, панорамных снимков (ОПТГ) и ортодонтической ТРГ",
+      en: "OSSTEM 3-in-1 3D CBCT, panoramic OPG, and cephalometric imaging unit in Tashkent",
+    },
+  },
+  {
+    id: "zoom-4-whitening",
+    image: CLINIC_PHOTOS.whitening.src,
+    srcSet: CLINIC_PHOTOS.whitening.srcSet,
+    width: CLINIC_PHOTOS.whitening.width,
+    height: CLINIC_PHOTOS.whitening.height,
+    title: {
+      uz: "Zoom 4 LED tish oqartirish tizimi",
+      ru: "Система холодного LED-отбеливания Zoom 4",
+      en: "Zoom 4 Cold-LED Whitening System",
+    },
+    desc: {
+      uz: "Emalni qizdirmaydigan sovuq LED chiroq yordamida xavfsiz tish oqartirish apparati",
+      ru: "Профессиональная лампа холодного LED-отбеливания Zoom 4 в клинике",
+      en: "In-office Zoom 4 cold-LED teeth whitening accelerator",
+    },
+  },
 ];

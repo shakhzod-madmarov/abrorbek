@@ -20,6 +20,8 @@ export const SERVICE_SLUGS = [
   "metalkeramika-sirkon",
   "implantatsiya",
   "restavratsiya",
+  "osstem-3d-rentgen",
+  "zoom-4-oqartirish",
 ];
 
 export const PROBLEM_SLUGS = [

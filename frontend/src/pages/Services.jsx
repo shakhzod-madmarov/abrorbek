@@ -1,5 +1,6 @@
 import { useId, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { DiagnosticsAndWhiteningSection } from "../components/DiagnosticsAndWhiteningSection";
 import { FilterPills } from "../components/FilterPills";
 import { InlineBookingSection } from "../components/InlineBookingSection";
 import { PageHeader } from "../components/PageHeader";
@@ -22,7 +23,10 @@ export const Services = () => {
 
   const meta = getSeoMeta("/xizmatlar", lang);
   const filtered = useMemo(
-    () => (category === "all" ? SERVICES : SERVICES.filter((s) => s.category === category)),
+    () =>
+      category === "all"
+        ? SERVICES.filter((s) => !s.featuredGroup)
+        : SERVICES.filter((s) => s.category === category),
     [category],
   );
 
@@ -76,13 +80,15 @@ export const Services = () => {
             value={category}
             onChange={setCategory}
           />
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className={`mt-8 grid gap-5 sm:grid-cols-2 ${filtered.length <= 2 ? "lg:grid-cols-2" : "lg:grid-cols-3"}`}>
             {filtered.map((svc) => (
               <ServiceCard key={svc.slug} service={svc} bookingSource="services-grid" />
             ))}
           </div>
         </div>
       </section>
+
+      {category === "all" ? <DiagnosticsAndWhiteningSection /> : null}
 
       <section id="narxlar" aria-labelledby="pricing-heading" className="scroll-mt-20 bg-surface-mist py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

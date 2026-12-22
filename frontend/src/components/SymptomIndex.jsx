@@ -18,6 +18,10 @@ const SYMPTOMS = [
   { slug: "implantatsiya", label: { uz: "Implant ustiga toj qo'yish", ru: "Коронка на имплант", en: "Implant prosthetics" } },
   { to: "/tish-muammolari/tish-yeyilishi-va-jag-ogrigi", label: { uz: "Tish yeyilishi va jag' chirsillashi", ru: "Стираемость зубов и щёлканье челюсти", en: "Tooth wear & TMJ clicking" } },
   { to: "/tish-muammolari/tish-sezuvchanligi-va-ogrigi", label: { uz: "Sovuq-issiqqa sezuvchanlik", ru: "Боль от холодного или при накусывании", en: "Cold sensitivity & biting pain" } },
+  { slug: "zoom-4-oqartirish", label: { uz: "Zoom 4 bilan tish oqartirish", ru: "Отбеливание зубов Zoom 4", en: "Zoom 4 teeth whitening" } },
+  { slug: "zoom-4-oqartirish", label: { uz: "Sarg'aygan emal va qahva dog'lari", ru: "Пигментный налёт и потемнение эмали", en: "Yellowing enamel & coffee stains" } },
+  { slug: "osstem-3d-rentgen", label: { uz: "OSSTEM 3D Rentgen (KT, TRG)", ru: "3D-рентген OSSTEM (КТ, ОПТГ, ТРГ)", en: "OSSTEM 3D CBCT & TRG X-ray" } },
+  { slug: "osstem-3d-rentgen", label: { uz: "Aql tishi va ildiz kanali 3D surati", ru: "3D-снимок зубов мудрости и каналов", en: "3D wisdom tooth & root canal scan" } },
 ];
 
 export const SymptomIndex = ({ className = "bg-white" }) => {

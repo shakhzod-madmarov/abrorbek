@@ -47,11 +47,13 @@ const SERVICE_IMAGE_MAP = {
   "/xizmatlar/metalkeramika-sirkon": { key: "treatment_crowns", title: "Toshkentda metallokeramika va sirkon tojlar — Dr. Abrorbek Usarov" },
   "/xizmatlar/implantatsiya": { key: "treatment_implant", title: "Toshkentda tish implanti va protezlash — Dr. Abrorbek Usarov" },
   "/xizmatlar/restavratsiya": { key: "treatment_restoration", title: "Toshkentda badiiy tish restavratsiyasi — Dr. Abrorbek Usarov" },
+  "/xizmatlar/osstem-3d-rentgen": { key: "treatment_cbct", title: "Toshkentda OSSTEM 3D Rentgen (KT, OPG, TRG) — Dr. Abrorbek Usarov" },
+  "/xizmatlar/zoom-4-oqartirish": { key: "treatment_whitening", title: "Toshkentda Zoom 4 LED tish oqartirish — Dr. Abrorbek Usarov" },
 };
 
 const CLINIC_IMAGES = [
-  { key: "clinic_room_2", title: "Aura Smile — Zamonaviy stomatologik kabinet" },
-  { key: "clinic_lobby", title: "Aura Smile — Bemorlar kutish hududi" },
+  { key: "clinic_room_2", title: "Stomatologik kabinet va kreslo — Toshkent" },
+  { key: "clinic_lobby", title: "Bemorlar kutish hududi — Toshkent" },
 ];
 
 const PUBLIC_PHOTOS = [
@@ -59,6 +61,8 @@ const PUBLIC_PHOTOS = [
   { path: "/photos/aura-smile-qabulxona-1280.webp", title: "Aura Smile klinikasi qabulxonasi — Toshkent" },
   { path: "/photos/aura-smile-stomatologik-kreslo-1280.webp", title: "Aura Smile davolash xonasi — Toshkent" },
   { path: "/photos/aura-smile-davolash-kabineti-680.webp", title: "Aura Smile shisha devorli kabinet — Toshkent" },
+  { path: "/photos/osstem-3d-rentgen-720.webp", title: "OSSTEM 3D CBCT kompyuter tomografiyasi va TRG rentgeni — Toshkent" },
+  { path: "/photos/zoom-4-tish-oqartirish-720.webp", title: "Zoom 4 LED sovuq tish oqartirish tizimi — Toshkent" },
 ];
 
 const getPriority = (basePath) => {
