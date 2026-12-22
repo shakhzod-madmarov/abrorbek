@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#1C2541"/>
+    </linearGradient>
+  </defs>
+  <svg x="72" y="16" width="368" height="368" viewBox="0 0 100 100">
+    <rect width="100" height="100" rx="20" fill="url(#bg)" />
+    <path fill-rule="evenodd" d="M40 13C22 5 9 15 9 35C9 52 21 91 34 91C45 91 43 72 50 72C57 72 55 91 66 91C79 91 91 52 91 35C91 17 81 9 69 9C54 9 46 30 32 23C26 20 23 28 29 31C45 39 55 17 67 17C58 20 52 45 31 40C51 52 60 14 74 18L72 28Q72 30 75 29L73 32L79 40Q81 43 76 44Q73 45 75 48L72 50Q74 52 71 54C69 56 73 63 66 63C60 63 57 60 50 60C38 60 37 79 33 79C29 79 17 50 17 35C17 20 25 15 37 20C42 22 45 15 40 13Z" fill="#FFFFFF" />
+  </svg>
+  <text x="256" y="458" text-anchor="middle" font-family="'Arial Rounded MT Bold', Outfit, 'Segoe UI', sans-serif" font-weight="800" font-size="54" fill="#0B132B" letter-spacing="1.5">DR. ABRORBEK</text>
+</svg>

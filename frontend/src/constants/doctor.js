@@ -1,0 +1,285 @@
+const cert = (slug, year, issuer, title) => ({
+  slug,
+  year,
+  issuer,
+  title,
+  src: `/photos/sertifikatlar/${slug}-1400.webp`,
+  thumb: `/photos/sertifikatlar/${slug}-640.webp`,
+  width: 1400,
+  height: 1050,
+});
+
+export const DOCTOR = {
+  id: "abrorbek-usarov",
+  brandName: "Dr. Abrorbek Usarov",
+  shortBrand: "DR. ABRORBEK",
+  name: "Dr. Abrorbek Usarov",
+  fullName: "Abrorbek Usarov Baxtiyor o'g'li",
+  domain: "dr-abrorbek.uz",
+  siteUrl: "https://dr-abrorbek.uz",
+  alternateNames: [
+    "Dr. Abrorbek Usarov",
+    "Abrorbek Usarov Baxtiyor o'g'li",
+    "Dr. Abrorbek Usarov Toshkent",
+    "Stomatolog Abrorbek Usarov",
+    "Ortoped Ortodont Toshkent",
+    "Стоматолог Аброрбек Усаров Ташкент",
+    "Ортопед Ортодонт Ташкент",
+  ],
+  photo: {
+    src: "/photos/shifokorlar/abrorbek-usarov-800.webp",
+    srcSet: "/photos/shifokorlar/abrorbek-usarov-400.webp 400w, /photos/shifokorlar/abrorbek-usarov-800.webp 800w",
+    width: 800,
+    height: 1000,
+  },
+  role: {
+    uz: "Ortoped va Ortodont stomatolog",
+    ru: "Стоматолог-ортопед и ортодонт",
+    en: "Prosthodontist & Orthodontist",
+  },
+  experienceYears: 8,
+  education: [
+    {
+      institution: {
+        uz: "Toshkent Davlat Stomatologiya instituti (TDSI)",
+        ru: "Ташкентский государственный стоматологический институт (ТГСИ)",
+        en: "Tashkent State Dental Institute (TSDI)",
+      },
+      degree: {
+        uz: "Stomatologiya fakulteti — oliy tibbiy ta'lim",
+        ru: "Стоматологический факультет — высшее медицинское образование",
+        en: "Faculty of Dentistry — DDS / dental medical degree",
+      },
+    },
+    {
+      institution: {
+        uz: "EMU universiteti (Toshkent)",
+        ru: "Университет EMU (Ташкент)",
+        en: "EMU University (Tashkent)",
+      },
+      degree: {
+        uz: "Magistratura — ortodontiya va ortopedik stomatologiya",
+        ru: "Магистратура — ортодонтия и ортопедическая стоматология",
+        en: "Master's degree (Magistr) — orthodontics & prosthodontics",
+      },
+    },
+  ],
+  tagline: {
+    uz: "Har bir bemor go'zal tabassumga va mamnun bo'lishga loyiq",
+    ru: "Каждый пациент достоин красивой улыбки и удовлетворённости результатом",
+    en: "Every patient deserves a beautiful smile and full satisfaction",
+  },
+  subTagline: {
+    uz: "Toshkent shahrida 8 yildan ortiq tajribaga ega ortoped va ortodont stomatolog. Toshkent Davlat Stomatologiya instituti bitiruvchisi, EMU universiteti magistri. Yevropa va Yaponiya standartlari asosida breket, elayner, vinir, sirkon, implant va restavratsiya.",
+    ru: "Стоматолог-ортопед и ортодонт в Ташкенте с опытом более 8 лет. Выпускник ТГСИ и магистр университета EMU. Брекеты, элайнеры, виниры, цирконий, имплантация и реставрация по европейским и японским стандартам.",
+    en: "Tashkent-based prosthodontist and orthodontist with over 8 years of experience. Graduate of Tashkent State Dental Institute and Master's graduate at EMU University delivering care to European and Japanese standards.",
+  },
+  bio: {
+    uz: "Usarov Abrorbek Baxtiyor o'g'li — Toshkent shahrida 8 yildan ortiq amaliy tajribaga ega ortoped va ortodont stomatolog. Toshkent Davlat Stomatologiya institutini tamomlab, EMU universitetida magistratura (Magistr) bosqichida tahsil olgan. Hozirda Toshkent shahrida bemorlarni qabul qiladi — har bir bemorni tinglab, og'riqsiz va qulay yechim berishga intiladi.",
+    ru: "Усаров Аброрбек Бахтиёр угли — стоматолог-ортопед и ортодонт в городе Ташкенте со стажем более 8 лет. Окончил ТГСИ и магистратуру университета EMU. Ведёт приём в Ташкенте: внимательно выслушивает каждого пациента и подбирает безболезненное решение по стандартам Европы и Японии.",
+    en: "Abrorbek Usarov Baxtiyor o'g'li is a Tashkent prosthodontist and orthodontist with over 8 years of clinical experience. A graduate of Tashkent State Dental Institute with Master's training at EMU University, he sees patients in Tashkent City, focusing on attentive listening and gentle, predictable care.",
+  },
+  quote: {
+    uz: "Har bir bemorni tinglab, muammosiga qulay va oson yechim topish — eng muhim maqsadim. Har bir bemor go'zal tabassumga va mamnun bo'lishga loyiq.",
+    ru: "Выслушать каждого пациента и предложить комфортное и простое решение — моя главная цель. Каждый пациент достоин красивой улыбки и довольного результата.",
+    en: "Listening carefully to each patient to offer a comfortable, straightforward solution is my priority. Every patient deserves a beautiful smile and peace of mind.",
+  },
+  phones: [
+    {
+      display: "+998 (95) 338-99-88",
+      href: "tel:+998953389988",
+      raw: "+998953389988",
+      primary: true,
+      label: { uz: "Qabulga yozilish telefoni", ru: "Телефон для записи", en: "Appointment phone" },
+    },
+  ],
+  social: {
+    telegram: "https://t.me/Aura_smile_uz",
+    telegramHandle: "@Aura_smile_uz",
+    instagram: "https://www.instagram.com/dr_abrorbek_usarov/",
+    instagramHandle: "@dr_abrorbek_usarov",
+  },
+  cities: [
+    {
+      id: "tashkent",
+      name: { uz: "Toshkent shahri — Qabul", ru: "г. Ташкент — Приём", en: "Tashkent City — Practice" },
+      detail: {
+        uz: "Toshkent shahrida qabul (aniq ko'cha va mo'ljal saytda tez orada yangilanadi; hozircha yozilishda operator yuboradi)",
+        ru: "Приём в городе Ташкенте (точный адрес и ориентир будут добавлены на сайт в ближайшее время и отправляются при записи)",
+        en: "Clinic appointments in Tashkent City (exact street address will be posted shortly and is shared immediately upon booking)",
+      },
+    },
+  ],
+  tashkentDistricts: [
+    "Chilonzor",
+    "Yunusobod",
+    "Mirzo Ulug'bek",
+    "Shayxontohur",
+    "Yakkasaroy",
+    "Mirobod",
+    "Olmazor",
+    "Uchtepa",
+    "Yashnobod",
+    "Sergeli",
+    "Bektemir",
+    "Yangihayot",
+  ],
+  addressParts: {
+    streetAddress: {
+      uz: "Toshkent shahri",
+      ru: "г. Ташкент",
+      en: "Tashkent City",
+    },
+    locality: { uz: "Toshkent", ru: "Ташкент", en: "Tashkent" },
+    region: { uz: "Toshkent shahri", ru: "г. Ташкент", en: "Tashkent City" },
+    postalCode: "100000",
+    country: "UZ",
+  },
+  address: {
+    uz: "Toshkent shahri (aniq manzil qabulga yozilganda yuboriladi)",
+    ru: "г. Ташкент (точный адрес высылается при записи)",
+    en: "Tashkent City (exact street address shared on booking)",
+  },
+  languagesSpoken: { uz: "o'zbek, rus", ru: "узбекский, русский", en: "Uzbek, Russian" },
+  hours: {
+    badge: { uz: "Toshkentda har kuni qabul", ru: "Приём в Ташкенте по записи", en: "Tashkent appointments" },
+    schedule: {
+      uz: "Dushanba–Shanba, 09:00–19:00 (Toshkent, oldindan yozilish orqali)",
+      ru: "Пн–Сб, 09:00–19:00 (Ташкент, по предварительной записи)",
+      en: "Mon–Sat, 09:00–19:00 (Tashkent, by appointment)",
+    },
+  },
+  geo: {
+    lat: 41.299496,
+    lng: 69.240073,
+  },
+  maps: {
+    yandexCityUrl: "https://yandex.uz/maps/10335/tashkent/",
+    googleMapsCityUrl: "https://maps.google.com/?q=Tashkent,Uzbekistan",
+    yandexWidgetSrc: "https://yandex.uz/map-widget/v1/?ll=69.240073%2C41.299496&z=11",
+  },
+  features: {
+    uz: [
+      "Har bir bemorni shaxsan tinglab, muammosiga og'riqsiz, qulay va oson yechim taklif qilish",
+      "Zamonaviy Yevropa va Yaponiya materiallari hamda xalqaro davolash standartlari",
+      "Funksional chaynash qulayligi va tabiiy estetik tabassum uyg'unligi",
+      "Stomatologik lupa va kofferdam (rezina to'siq) ostida aniq va toza ishlash",
+      "Toshkent shahrining barcha tumanlaridan bemorlar uchun qulay qabul tartibi",
+    ],
+    ru: [
+      "Индивидуальный приём: внимательно выслушиваю жалобы и подбираю безболезненное, понятное решение",
+      "Современные европейские и японские материалы и клинические протоколы",
+      "Баланс правильной жевательной функции и естественной эстетики улыбки",
+      "Работа под стоматологической оптикой (бинокулярами) и с коффердамом",
+      "Удобная запись для жителей всех районов города Ташкента",
+    ],
+    en: [
+      "Listening closely to every patient to provide painless, comfortable, easy-to-follow treatment plans",
+      "Modern European and Japanese dental materials and clinical protocols",
+      "Harmonizing comfortable chewing function with natural smile aesthetics",
+      "Precision work under dental magnifying loupes and rubber dam isolation",
+      "Convenient appointment scheduling for patients across all Tashkent districts",
+    ],
+  },
+  technologies: [
+    {
+      name: {
+        uz: "Stomatologik lupa bilan aniq nazorat",
+        ru: "Оптическое увеличение (бинокуляры)",
+        en: "Dental magnifying loupes",
+      },
+      detail: {
+        uz: "Vinir, toj va tish restavratsiyalarini kattalashtirish ostida bajarish — chetlarning mukammal zich yopishishi va minimal charxlash kafolati.",
+        ru: "Подготовка под виниры, коронки и реставрации под увеличением — идеальное прилегание и бережное сохранение тканей зуба.",
+        en: "Preparing veneers, crowns, and restorations under magnification ensures ultra-tight margins and minimal tooth reduction.",
+      },
+    },
+    {
+      name: {
+        uz: "Yevropa va Yaponiya materiallari",
+        ru: "Материалы Европы и Японии",
+        en: "European & Japanese materials",
+      },
+      detail: {
+        uz: "Sertifikatlangan Yevropa va Yaponiya kompozitlari, adgeziv tizimlari, keramik hamda sirkon bloklari — mustahkamlik va tabiiy rang.",
+        ru: "Сертифицированные европейские и японские композиты, адгезивные системы, керамика и диоксид циркония — прочность и естественный блеск.",
+        en: "Certified European and Japanese composites, bonding systems, ceramics, and zirconia for lasting strength and natural translucency.",
+      },
+    },
+    {
+      name: {
+        uz: "Ortodontiyada raqamli tahlil",
+        ru: "Цифровое планирование прикуса",
+        en: "Digital orthodontic planning",
+      },
+      detail: {
+        uz: "Breket yoki elayner o'rnatishdan oldin tishlar va jag' nisbati aniq hisoblanadi — muddat va kutilayotgan natija oldindan ko'rsatiladi.",
+        ru: "До фиксации брекетов или элайнеров проводится расчёт снимков и моделей — вы заранее видите этапы, сроки и результат.",
+        en: "Before braces or aligners, X-rays and arch proportions are analyzed digitally so timeline and expected outcomes are clear upfront.",
+      },
+    },
+    {
+      name: {
+        uz: "Kofferdam (rezina to'siq) izolatsiyasi",
+        ru: "Изоляция коффердамом",
+        en: "Rubber dam isolation",
+      },
+      detail: {
+        uz: "Restavratsiya va vinirlarni yopishtirishda tish so'lakdan to'liq ajratiladi — bu plomba va keramikaning uzoq yillar mustahkam turishini ta'minlaydi.",
+        ru: "Полная изоляция зуба от слюны при реставрации и фиксации виниров — залог надёжного сцепления и долгого срока службы.",
+        en: "Keeping the working tooth completely dry during restorations and veneer bonding guarantees durable adhesion.",
+      },
+    },
+    {
+      name: {
+        uz: "Funksional prikus va bo'g'im hisobi",
+        ru: "Функциональный расчёт прикуса",
+        en: "Functional bite & TMJ alignment",
+      },
+      detail: {
+        uz: "Har bir toj, vinir yoki implant ustidagi tish chaynash yuklamasiga moslab qo'yiladi — chaynash qulay va charchoqsiz bo'ladi.",
+        ru: "Каждая коронка, винир и протез на импланте моделируется с учётом жевательной нагрузки — без дискомфорта и перегрузки.",
+        en: "Every crown, veneer, and implant restoration is balanced to your natural bite for effortless, comfortable chewing.",
+      },
+    },
+    {
+      name: {
+        uz: "Shaffof reja va bosqichma-bosqich aloqa",
+        ru: "Прозрачный план и связь с врачом",
+        en: "Clear plan & continuous support",
+      },
+      detail: {
+        uz: "Ko'rikdan so'ng barcha bosqichlar, muddat va narx ochiq tushuntiriladi. Davolashdan keyin ham Telegram (@Aura_smile_uz) orqali aloqada qolamiz.",
+        ru: "После осмотра подробно объясняются все этапы, сроки и стоимость. После завершения лечения мы остаёмся на связи в Telegram (@Aura_smile_uz).",
+        en: "After examination, every step, timeline, and cost is explained openly, with ongoing follow-up via Telegram (@Aura_smile_uz).",
+      },
+    },
+  ],
+  certificates: [
+    cert("ortho-academy-mini-rezidentura-2025", 2025, "Ortho Academy", {
+      uz: "Ortodontiya bo'yicha «Mini-Rezidentura» dasturi",
+      ru: "Программа «Мини-резидентура» по ортодонтии",
+      en: "“Mini-Residency” orthodontics programme",
+    }),
+    cert("dental-academy-vinirlar-a-z-2025", 2025, "Dental Academy, Toshkent", {
+      uz: "«Vinirlar A dan Z gacha» kursi, 16 soat",
+      ru: "Курс «Виниры от А до Я», 16 часов",
+      en: "“Veneers from A to Z” course, 16 hours",
+    }),
+    cert("dental-academy-toj-vinir-preparatsiya-2024", 2024, "Dental Academy", {
+      uz: "Toj va vinir uchun tishni tayyorlash (ortopediya kursi)",
+      ru: "Препарирование зубов под коронки и виниры (курс ортопедии)",
+      en: "Mastering Advanced Techniques in Crown and Veneer Preparation",
+    }),
+    cert("bek-dental-ortodontiya-2024", 2024, "Bek Dental — Project Orthofocus", {
+      uz: "«Ortodontiyada zamonaviy davolash usullari 2.0», 32 soat",
+      ru: "«Современные методы лечения в ортодонтии 2.0», 32 часа",
+      en: "“Modern orthodontic treatment methods 2.0”, 32 hours",
+    }),
+    cert("dental-academy-restavratsiya-2024", 2024, "Dental Academy & Bek Dental Academy", {
+      uz: "Frontal va jag' tishlari restavratsiyasi — amaliy kurs",
+      ru: "Реставрация фронтальных и жевательных зубов — практический курс",
+      en: "Front and posterior tooth restoration — hands-on course",
+    }),
+  ],
+};
