@@ -7,9 +7,9 @@ export const CLINIC_FAQS = [
       en: "Where does Dr. Abrorbek Usarov practice in Tashkent City?",
     },
     answer: {
-      uz: "Dr. Abrorbek Usarov Toshkent shahri, Farhod ko'chasida (Chilonzor / Uchtepa hududi) qabul qiladi. Aniq mo'ljal va bino raqami saytga tez orada qo'shiladi; hozircha qabulga yozilganingizda Telegram (@Aura_smile_uz) yoki +998 (97) 646-93-03 orqali yuboriladi.",
-      ru: "Доктор Аброрбек Усаров ведёт приём в Ташкенте на улице Фархадской (Чиланзар / Учтепа). Точный ориентир отправляется при записи в Telegram (@Aura_smile_uz) или по телефону +998 (97) 646-93-03.",
-      en: "Dr. Abrorbek Usarov practices on Farkhad street in Tashkent (Chilonzor / Uchtepa area). Exact landmark directions are sent upon confirmation via Telegram (@Aura_smile_uz) or +998 (97) 646-93-03.",
+      uz: "Stomatolog Abrorbek Usarov Toshkent shahri, Farhod ko'chasida (Chilonzor va Uchtepa hududi) qabul qiladi. Chilonzor, Yunusobod, Mirzo Ulug'bek, Shayxontohur, Yakkasaroy, Mirobod, Olmazor, Yashnobod, Sergeli, Bektemir va Yangihayot tumanlaridan keluvchilar uchun qulay; aniq mo'ljal yozilishda Telegram (@Aura_smile_uz) yoki +998 (97) 646-93-03 orqali yuboriladi.",
+      ru: "Стоматолог Аброрбек Усаров (Stomatolog Abrorbek) ведёт приём в Ташкенте на улице Фархадской (район Чиланзар / Учтепа), удобно для жителей всех 12 районов города. Точный ориентир отправляется при записи в Telegram (@Aura_smile_uz) или по телефону +998 (97) 646-93-03.",
+      en: "Stomatolog Abrorbek Usarov practices on Farkhad street in Tashkent City (Chilonzor / Uchtepa area), serving patients across all 12 districts including Yunusobod, Mirzo Ulug'bek, Shayxontohur, Yakkasaroy, Mirobod, and Sergeli. Landmark directions are sent upon confirmation via @Aura_smile_uz or +998 (97) 646-93-03.",
     },
   },
   {
@@ -33,9 +33,35 @@ export const CLINIC_FAQS = [
       en: "Which dental treatments does Dr. Abrorbek provide?",
     },
     answer: {
-      uz: "Ortopediya va ortodontiya yo'nalishlarida: breket tizimlari, shaffof elaynerlar, keramik vinirlar, metallokeramika va sirkon tojlar, tish implantatsiyasi hamda implant ustiga protezlash, shuningdek tishlarni badiiy restavratsiya qilish.",
-      ru: "В рамках ортопедии и ортодонтии: брекет-системы, прозрачные элайнеры, керамические виниры, металлокерамические и циркониевые коронки, имплантация и протезирование на имплантах, художественная реставрация зубов.",
-      en: "Comprehensive orthodontics and prosthodontics: braces, clear aligners, ceramic veneers, metal-ceramic & zirconia crowns, dental implants & implant crowns, and aesthetic composite tooth restoration.",
+      uz: "Ortopediya, ortodontiya, estetika va diagnostika yo'nalishlarida: breket tizimlari, shaffof elaynerlar, keramik vinirlar, metallokeramika va sirkon tojlar, tish implantatsiyasi, badiiy restavratsiya, OSSTEM 3D rentgen (KT, OPG, TRG) hamda Zoom 4 LED tish oqartirish.",
+      ru: "Ортопедия, ортодонтия, эстетика и цифровая диагностика: брекет-системы, прозрачные элайнеры, керамические виниры, металлокерамические и циркониевые коронки, имплантация, художественная реставрация, 3D КТ OSSTEM (ОПТГ, ТРГ) и отбеливание Zoom 4.",
+      en: "Comprehensive orthodontics, prosthodontics, whitening, and 3D diagnostics: braces, clear aligners, porcelain veneers, metal-ceramic & zirconia crowns, dental implants, composite restoration, OSSTEM 3D CBCT/OPG/TRG imaging, and Zoom 4 LED teeth whitening.",
+    },
+  },
+  {
+    id: "diagnostics-3d",
+    question: {
+      uz: "OSSTEM 3D rentgen (KT, OPG, TRG) qachon va nega kerak bo'ladi?",
+      ru: "Когда нужен 3D-рентген OSSTEM (КТ, ОПТГ, ТРГ) в Ташкенте?",
+      en: "When is OSSTEM 3D CBCT, panoramic OPG, or TRG X-ray needed?",
+    },
+    answer: {
+      uz: "Implant qo'yishdan oldin suyak qalinligi va nerv joylashuvini, breket/elaynerdan oldin prikus va jag' burchaklarini (TRG), shuningdek aql tishi hamda eski toj ostidagi yashirin muammolarni 50–80 mkm aniqlikda past dozada ko'rish uchun zarur.",
+      ru: "Точный 3D-снимок необходим перед имплантацией (оценка кости и каналов нерва), перед брекетами и элайнерами (расчёт ТРГ), при ретинированных зубах мудрости и контроле лечения корневых каналов — сканирование занимает около 10 секунд.",
+      en: "3D CBCT and cephalometric TRG scans are essential before dental implants (bone volume & nerve mapping), before braces or aligners, for impacted wisdom teeth, or hidden decay under old crowns — completed in ~10 seconds at low radiation dose.",
+    },
+  },
+  {
+    id: "whitening-zoom4",
+    question: {
+      uz: "Zoom 4 sovuq LED tish oqartirish emalga zarar qilmaydimi?",
+      ru: "Безопасно ли отбеливание зубов Zoom 4 LED для эмали?",
+      en: "Is Zoom 4 cold-LED teeth whitening safe for sensitive enamel?",
+    },
+    answer: {
+      uz: "To'g'ri tayyorgarlik bilan xavfsiz: Zoom 4 sovuq ko'k LED (400–505 nm) tish nervini qizdirmaydi, milk LiquiDam himoyasi bilan berkitiladi va yakunda ACP mineral gel emal sezuvchanligini kamaytiradi. Karies va yorilishlar oldindan tekshiriladi.",
+      ru: "При правильном протоколе процедура безопасна: холодный LED-спектр 400–505 нм не перегревает пульпу, десна защищается жидким коффердамом, а гель ACP укрепляет эмаль. Предварительно проводится осмотр на кариес и налёт.",
+      en: "When screened upfront for cavities and plaque, Zoom 4 cold blue LED (400–505 nm) prevents pulp overheating, LiquiDam protects gums, and ACP gel remineralizes enamel after brightening 4–8 shades in one visit.",
     },
   },
   {

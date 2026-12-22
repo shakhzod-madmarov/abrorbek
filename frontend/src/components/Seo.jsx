@@ -1,5 +1,6 @@
 import { useContext, useEffect } from "react";
 import { DOCTOR } from "../constants/doctor";
+import { SEARCH_ENGINES } from "../constants/siteConfig";
 import { PrerenderContext, SEO_MARKER_TYPE } from "../context/SeoCollector";
 import { LANGS, toCanonicalUrl } from "../utils/language";
 
@@ -97,6 +98,8 @@ export const Seo = ({
     upsertMeta("name", "geo.placename", geoPlacename);
     upsertMeta("name", "geo.position", `${DOCTOR.geo.lat};${DOCTOR.geo.lng}`);
     upsertMeta("name", "ICBM", `${DOCTOR.geo.lat}, ${DOCTOR.geo.lng}`);
+    if (SEARCH_ENGINES.googleVerification) upsertMeta("name", "google-site-verification", SEARCH_ENGINES.googleVerification);
+    if (SEARCH_ENGINES.yandexVerification) upsertMeta("name", "yandex-verification", SEARCH_ENGINES.yandexVerification);
 
     upsertMeta("property", "og:title", title);
     upsertMeta("property", "og:description", description);

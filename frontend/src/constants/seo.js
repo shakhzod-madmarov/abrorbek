@@ -25,14 +25,14 @@ export const PAGE_SEO = {
       en: "Dr. Abrorbek Usarov | Prosthodontist & Orthodontist in Tashkent",
     },
     description: {
-      uz: "Toshkentda ortoped-ortodont Abrorbek Usarov (8+ yil, EMU Magistr). Breket, elayner, vinir, sirkon, implant va restavratsiya. +998 97 646 93 03.",
-      ru: "Ортопед-ортодонт в Ташкенте Аброрбек Усаров (ТГСИ, магистр EMU, 8+ лет). Брекеты, элайнеры, виниры, цирконий, импланты. +998 97 646 93 03.",
-      en: "Tashkent orthodontist & prosthodontist Dr. Abrorbek Usarov (8+ yrs, EMU Master's). Braces, aligners, veneers, zirconia & implants. +998 97 646 93 03.",
+      uz: "Stomatolog Abrorbek Usarov (Toshkent, Farhod ko'chasi, 8+ yil). Breket, elayner, vinir, sirkon, implant, OSSTEM 3D KT va Zoom 4. +998 97 646 93 03.",
+      ru: "Стоматолог Аброрбек Усаров в Ташкенте (Фархадская, 8+ лет): брекеты, элайнеры, виниры, цирконий, импланты, 3D КТ OSSTEM и Zoom 4. +998 97 646 93 03.",
+      en: "Stomatolog Abrorbek Usarov in Tashkent (8+ yrs): braces, aligners, veneers, zirconia, implants, OSSTEM 3D CBCT & Zoom 4 whitening. +998 97 646 93 03.",
     },
     keywords: {
-      uz: "Stomatolog Abrorbek, Toshkentda ortodont, Toshkentda ortoped stomatolog, Farhod ko'chasi stomatologiya, Chilonzor stomatolog, breket Toshkent, elayner Toshkent, vinir Toshkent, sirkon toj Toshkent, implant Toshkent, Dr. Abrorbek Usarov, тиш шифокори Тошкент, Фарҳод кўчаси стоматология",
-      ru: "Stomatolog Abrorbek, ортодонт Ташкент, стоматолог ортопед Ташкент, стоматология Фархадская Чиланзар, брекеты Ташкент цены, элайнеры Ташкент, виниры Ташкент, циркониевые коронки Ташкент, имплантация зубов Ташкент, Аброрбек Усаров",
-      en: "Stomatolog Abrorbek, orthodontist Tashkent, prosthodontist Tashkent, Farkhad street dentist Tashkent, braces Tashkent, clear aligners Tashkent, porcelain veneers Uzbekistan, zirconia crowns Tashkent, dental implants Tashkent, Dr. Abrorbek Usarov",
+      uz: "Stomatolog Abrorbek, Toshkentda eng yaxshi stomatolog, Toshkentda ortodont, Toshkentda ortoped stomatolog, Farhod ko'chasi stomatologiya, Chilonzor stomatolog, Uchtepa tish shifokori, Yunusobod stomatolog, breket Toshkent, elayner Toshkent, vinir Toshkent, sirkon toj Toshkent, tish implanti Toshkent, OSSTEM 3D rentgen Toshkent, Zoom 4 tish oqartirish, тиш шифокори Тошкент, стоматология Тошкент, Чилонзор тиш шифокори, Фарҳод кўчаси стоматология, тиш оғриғи даволаш",
+      ru: "Stomatolog Abrorbek, стоматолог Ташкент, хороший стоматолог Ташкент, ортодонт Ташкент, стоматолог ортопед Ташкент, стоматология Фархадская Чиланзар Учтепа, брекеты Ташкент цены, элайнеры Ташкент, виниры E-max Ташкент, циркониевые коронки Ташкент, имплантация зубов Ташкент, 3D КТ зубов OSSTEM Ташкент, отбеливание Zoom 4 Ташкент, лечение боли в зубе Ташкент, Аброрбек Усаров",
+      en: "Stomatolog Abrorbek, dentist in Tashkent, best orthodontist Tashkent Uzbekistan, prosthodontist Tashkent, Farkhad street Chilonzor Uchtepa dentist, braces Tashkent, clear aligners Tashkent, porcelain veneers Uzbekistan, zirconia crowns Tashkent, dental implants Tashkent, OSSTEM 3D CBCT scan Tashkent, Zoom 4 teeth whitening Tashkent, broken tooth sensitive teeth repair Tashkent, Dr. Abrorbek Usarov",
     },
   },
   "/shifokor": {
@@ -59,14 +59,14 @@ export const PAGE_SEO = {
       en: "Dental Treatments in Tashkent | Dr. Abrorbek",
     },
     description: {
-      uz: "Toshkentda breket, elayner, vinir, metallokeramika, sirkon toj, implant va restavratsiya — Yevropa va Yaponiya standartlarida og'riqsiz davolash.",
-      ru: "Услуги в Ташкенте: брекеты, элайнеры, виниры, металлокерамика, циркониевые коронки, имплантация и реставрация по стандартам Европы и Японии.",
-      en: "Orthodontic, prosthodontic, implant, and aesthetic restoration treatments in Tashkent using modern European & Japanese standards.",
+      uz: "Toshkentda breket, elayner, vinir, sirkon toj, implant, restavratsiya, OSSTEM 3D rentgen va Zoom 4 oqartirish. Farhod ko'chasi, +998 97 646 93 03.",
+      ru: "Услуги стоматолога в Ташкенте: брекеты, элайнеры, виниры, цирконий, импланты, реставрация, 3D КТ OSSTEM и Zoom 4 отбеливание. +998 97 646 93 03.",
+      en: "Dental care in Tashkent: braces, aligners, veneers, zirconia crowns, implants, restoration, OSSTEM 3D CBCT & Zoom 4 whitening. +998 97 646 93 03.",
     },
     keywords: {
-      uz: "stomatologiya xizmatlari Toshkent, breket qo'yish Toshkent, elaynerlar narxi, vinirlar Toshkent, sirkon va metallokeramika, tish implanti, tish restavratsiyasi, тиш даволаш хизматлари Тошкент",
-      ru: "услуги стоматологии Ташкент, поставить брекеты Ташкент, прозрачные элайнеры, виниры цена Ташкент, коронки цирконий Ташкент, реставрация зубов",
-      en: "dental treatments Tashkent, braces Tashkent, clear aligners Uzbekistan, veneers Tashkent, zirconia crowns, dental implants",
+      uz: "stomatologiya xizmatlari Toshkent, breket qo'yish Toshkent, elaynerlar narxi, vinirlar Toshkent, sirkon va metallokeramika, tish implanti, tish restavratsiyasi, OSSTEM 3D rentgen Toshkent, Zoom 4 tish oqartirish narxi, Chilonzor Uchtepa stomatologiya, тиш даволаш хизматлари Тошкент, тиш оқартириш Тошкент",
+      ru: "услуги стоматологии Ташкент, поставить брекеты Ташкент, прозрачные элайнеры, виниры цена Ташкент, коронки цирконий Ташкент, реставрация зубов, 3D снимок КТ ОПТГ ТРГ Ташкент, отбеливание Zoom 4 Ташкент, Чиланзар Учтепа стоматолог",
+      en: "dental treatments Tashkent, braces Tashkent, clear aligners Uzbekistan, veneers Tashkent, zirconia crowns, dental implants, OSSTEM 3D CBCT Tashkent, Zoom 4 LED whitening Tashkent, Farkhad street dental clinic",
     },
   },
   "/galereya": {
@@ -81,9 +81,9 @@ export const PAGE_SEO = {
       en: "Clinical workflow video with loupes and rubber dam isolation, Aura Smile treatment suites, and official certificates of Dr. Abrorbek Usarov.",
     },
     keywords: {
-      uz: "Dr. Abrorbek galereya, stomatolog ish jarayoni video, Ortho Academy sertifikat, Dental Academy sertifikat, Aura Smile xonalari",
-      ru: "галерея стоматолога Ташкент, сертификаты ортодонта, видео лечения зубов",
-      en: "Dr. Abrorbek gallery, orthodontic certificates, dental suite photos",
+      uz: "Dr. Abrorbek galereya, stomatolog ish jarayoni video, Ortho Academy sertifikat, Dental Academy sertifikat, OSSTEM 3D rentgen apparat, Zoom 4 oqartirish xonasi, Aura Smile xonalari",
+      ru: "галерея стоматолога Ташкент, сертификаты ортодонта, видео лечения зубов, томограф OSSTEM фото, отбеливание Zoom 4 кабинет",
+      en: "Dr. Abrorbek gallery, orthodontic certificates, dental suite photos, OSSTEM 3D CBCT Tashkent clinic photo, Zoom 4 LED equipment",
     },
   },
   "/aloqa": {
@@ -93,14 +93,14 @@ export const PAGE_SEO = {
       en: "Contact & Location — Tashkent | Dr. Abrorbek Usarov",
     },
     description: {
-      uz: "Toshkentda Stomatolog Abrorbek Usarov qabuliga yozilish: +998 (97) 646-93-03, Farhod ko'chasi, Telegram @Aura_smile_uz.",
-      ru: "Контакты ортопеда-ортодонта Аброрбека Усарова в Ташкенте: +998 (97) 646-93-03, ул. Фархадская, Telegram @Aura_smile_uz.",
-      en: "Contact Dr. Abrorbek Usarov in Tashkent: +998 (97) 646-93-03, Farkhad street, Telegram @Aura_smile_uz.",
+      uz: "Stomatolog Abrorbek qabuli (Toshkent, Farhod ko'chasi — Chilonzor/Uchtepa): +998 97 646 93 03, +998 95 338 99 88, Telegram @Aura_smile_uz.",
+      ru: "Стоматолог Аброрбек в Ташкенте (ул. Фархадская — Чиланзар/Учтепа): +998 97 646 93 03, +998 95 338 99 88, Telegram @Aura_smile_uz.",
+      en: "Contact Stomatolog Abrorbek in Tashkent (Farkhad St, Chilonzor/Uchtepa): +998 97 646 93 03, +998 95 338 99 88, Telegram @Aura_smile_uz.",
     },
     keywords: {
-      uz: "Stomatolog Abrorbek telefon, +998 97 646 93 03, +998 95 338 99 88, Farhod ko'chasi stomatolog, Aura_smile_uz telegram",
-      ru: "Stomatolog Abrorbek телефон, +998 97 646 93 03, +998 95 338 99 88, Фархадская стоматология, запись Ташкент",
-      en: "Stomatolog Abrorbek phone Tashkent, Farkhad street dentist, +998 97 646 93 03, Aura_smile_uz telegram",
+      uz: "Stomatolog Abrorbek telefon, +998 97 646 93 03, +998 95 338 99 88, Farhod ko'chasi stomatolog, Chilonzor Uchtepa tish shifokori, Aura_smile_uz telegram, Фарҳод кўчаси стоматолог",
+      ru: "Stomatolog Abrorbek телефон, +998 97 646 93 03, +998 95 338 99 88, Фархадская стоматология, Чиланзар Учтепа ортодонт, запись Ташкент",
+      en: "Stomatolog Abrorbek phone Tashkent, Farkhad street Chilonzor dentist, +998 97 646 93 03, Aura_smile_uz telegram, Tashkent dental clinic address",
     },
   },
   "/qabul": {
@@ -110,14 +110,14 @@ export const PAGE_SEO = {
       en: "Book Dental Consultation in Tashkent | Dr. Abrorbek Usarov",
     },
     description: {
-      uz: "Toshkent, Farhod ko'chasida Dr. Abrorbek Usarov qabuliga onlayn yoziling: breket, elayner, vinir, sirkon, implant. +998 (97) 646-93-03.",
-      ru: "Онлайн-запись к ортопеду-ортодонту Аброрбеку Усарову в Ташкенте (ул. Фархадская): брекеты, элайнеры, виниры, имплантация. +998 97 646-93-03.",
-      en: "Book an appointment online with Dr. Abrorbek Usarov on Farkhad street in Tashkent for braces, aligners, veneers, crowns, or implants.",
+      uz: "Toshkent, Farhod ko'chasida Stomatolog Abrorbek qabuliga onlayn yoziling: breket, elayner, vinir, sirkon, implant, 3D KT, Zoom 4. 97 646 93 03.",
+      ru: "Онлайн-запись к стоматологу Аброрбеку в Ташкенте (ул. Фархадская): брекеты, элайнеры, виниры, импланты, 3D КТ OSSTEM, Zoom 4. +998 97 646 93 03.",
+      en: "Book online with Dr. Abrorbek in Tashkent (Farkhad St): braces, aligners, veneers, crowns, implants, OSSTEM 3D CBCT & Zoom 4. +998 97 646 93 03.",
     },
     keywords: {
-      uz: "stomatologga yozilish Toshkent, ortodont qabuli Toshkent, Dr. Abrorbek onlayn navbat, tish shifokoriga yozilish",
-      ru: "запись к стоматологу Ташкент, запись к ортодонту Ташкент, онлайн запись",
-      en: "book dentist Tashkent, book orthodontist Tashkent, appointment Dr. Abrorbek",
+      uz: "stomatologga yozilish Toshkent, ortodont qabuli Toshkent, Dr. Abrorbek onlayn navbat, tish shifokoriga yozilish, Zoom 4 navbat, 3D rentgen yozilish, стоматологга ёзилиш Тошкент",
+      ru: "запись к стоматологу Ташкент, запись к ортодонту Ташкент, онлайн запись Чиланзар Учтепа, запись на 3D КТ зубов, запись Zoom 4",
+      en: "book dentist Tashkent, book orthodontist Tashkent, appointment Dr. Abrorbek, schedule dental CT scan or whitening Tashkent",
     },
   },
   "/baho": {

@@ -97,7 +97,7 @@ export const AboutDoctor = () => {
                 <strong className="text-white">
                   {t({ uz: "Toshkent tumanlari bo'yicha qabul:", ru: "Приём пациентов из районов Ташкента:", en: "Serving Tashkent districts:" })}
                 </strong>{" "}
-                {DOCTOR.tashkentDistricts.join(" • ")}
+                {(DOCTOR.tashkentDistrictsLocalized[lang] || DOCTOR.tashkentDistricts).join(" • ")}
               </p>
             </div>
 

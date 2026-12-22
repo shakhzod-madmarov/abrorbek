@@ -1,5 +1,6 @@
 import { CLINIC_PHOTO_URLS } from "../constants/clinicPhotos";
 import { DOCTOR } from "../constants/doctor";
+import { PROBLEMS } from "../constants/problems";
 import { SERVICES } from "../constants/services";
 import { SITE_LASTMOD } from "../constants/siteConfig";
 import { toCanonicalUrl } from "../utils/language";
@@ -33,6 +34,7 @@ export const buildDoctorPerson = (lang = "uz") => ({
   worksFor: { "@id": `${DOCTOR.siteUrl}/#dentist` },
   knowsAbout: [
     ...SERVICES.map((svc) => svc.title[lang] || svc.title.uz),
+    ...PROBLEMS.map((p) => p.title[lang] || p.title.uz),
     "Orthodontics",
     "Prosthodontics",
     "Clear Aligners",
@@ -42,6 +44,7 @@ export const buildDoctorPerson = (lang = "uz") => ({
     "Composite Tooth Restoration",
     "OSSTEM 3D CBCT & Cephalometric X-Ray",
     "Zoom 4 LED Teeth Whitening",
+    "TMJ & Bite Rehabilitation",
   ],
   sameAs: [DOCTOR.social.instagram, DOCTOR.social.telegram],
 });
@@ -93,6 +96,16 @@ export const buildDentistSchemaGraph = ({
     closes: "20:00",
   };
 
+  const areaCityName = { uz: "Toshkent shahri", ru: "Ташкент", en: "Tashkent City" }[lang] || "Tashkent";
+  const areaRegionName = { uz: "Toshkent viloyati va shahri", ru: "Ташкент и Ташкентская область", en: "Tashkent Region" }[lang] || "Tashkent Region";
+  const localizedDistricts = DOCTOR.tashkentDistrictsLocalized[lang] || DOCTOR.tashkentDistricts;
+  const areaServed = [
+    { "@type": "City", name: areaCityName },
+    { "@type": "AdministrativeArea", name: areaRegionName },
+    { "@type": "Place", name: addrParts.streetAddress[lang] || addrParts.streetAddress.uz },
+    ...localizedDistricts.map((d) => ({ "@type": "Place", name: `${d}, ${areaCityName}` })),
+  ];
+
   const dentistEntity = {
     "@type": ["Dentist", "MedicalBusiness"],
     "@id": dentistId,
@@ -131,20 +144,50 @@ export const buildDentistSchemaGraph = ({
       latitude: DOCTOR.geo.lat,
       longitude: DOCTOR.geo.lng,
     },
-    areaServed: [
-      { "@type": "City", name: "Tashkent" },
-      { "@type": "AdministrativeArea", name: "Tashkent Region" },
-      ...DOCTOR.tashkentDistricts.map((d) => ({ "@type": "Place", name: `${d}, Tashkent` })),
+    areaServed,
+    medicalSpecialty: [
+      "https://schema.org/Dentistry",
+      "Orthodontics",
+      "Prosthodontics",
+      "Cosmetic Dentistry",
+      "Restorative Dentistry",
+      "Dental Implantology",
+      "Dental Radiology",
     ],
-    medicalSpecialty: ["https://schema.org/Dentistry"],
-    knowsAbout: SERVICES.map((svc) => svc.title[lang] || svc.title.uz),
+    knowsAbout: [
+      ...SERVICES.map((svc) => svc.title[lang] || svc.title.uz),
+      ...PROBLEMS.map((p) => ({
+        "@type": "MedicalCondition",
+        name: p.title[lang] || p.title.uz,
+        url: toCanonicalUrl(DOCTOR.siteUrl, `/tish-muammolari/${p.slug}`, lang),
+      })),
+    ],
+    potentialAction: {
+      "@type": "ReserveAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: toCanonicalUrl(DOCTOR.siteUrl, "/qabul", lang),
+        actionPlatform: [
+          "https://schema.org/DesktopWebPlatform",
+          "https://schema.org/MobileWebPlatform",
+        ],
+      },
+      result: {
+        "@type": "Reservation",
+        name: {
+          uz: "Toshkentda stomatolog qabuliga yozilish",
+          ru: "Запись к стоматологу в Ташкенте",
+          en: "Book a Dental Consultation in Tashkent",
+        }[lang],
+      },
+    },
     contactPoint: DOCTOR.phones.map((phone) => ({
       "@type": "ContactPoint",
       telephone: phone.raw,
       name: phone.label[lang],
       contactType: "customer service",
       hoursAvailable: openingHours,
-      availableLanguage: ["Uzbek", "Russian"],
+      availableLanguage: ["Uzbek", "Russian", "English"],
       url: toCanonicalUrl(DOCTOR.siteUrl, "/aloqa", lang),
     })),
     amenityFeature: [
@@ -175,8 +218,10 @@ export const buildDentistSchemaGraph = ({
             "@type": "Service",
             "@id": `${url}#service`,
             name: svc.title[lang],
+            serviceType: svc.category,
             description: svc.shortDesc[lang],
             provider: { "@id": dentistId },
+            areaServed: { "@type": "City", name: areaCityName },
             url,
           },
         };

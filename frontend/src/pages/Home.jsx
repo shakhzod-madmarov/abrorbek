@@ -26,7 +26,7 @@ export const Home = () => {
   const { lang, t } = useLanguage();
   const { openBooking } = useBooking();
   const meta = getSeoMeta("/", lang);
-  const homeFaqs = CLINIC_FAQS.slice(0, 6);
+  const homeFaqs = CLINIC_FAQS.slice(0, 8);
   const heroStats = {
     uz: [
       { value: "8+", label: "Yillik tajriba", accent: "text-brand-teal" },

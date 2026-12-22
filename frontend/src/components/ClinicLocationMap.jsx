@@ -20,8 +20,9 @@ const Row = ({ label, children }) => (
 );
 
 export const ClinicLocationMap = () => {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const headingId = useId();
+  const districts = DOCTOR.tashkentDistrictsLocalized[lang] || DOCTOR.tashkentDistricts;
 
   return (
     <section id="manzil" aria-labelledby={headingId} className="bg-white py-14 sm:py-20">
@@ -37,7 +38,7 @@ export const ClinicLocationMap = () => {
                 <Row label={t(LABELS.tashkent)}>{t(DOCTOR.cities[0].detail)}</Row>
                 <Row label={t(LABELS.districts)}>
                   <span className="text-sm font-medium leading-relaxed text-brand-steel">
-                    {DOCTOR.tashkentDistricts.join(", ")}
+                    {districts.join(", ")}
                   </span>
                 </Row>
                 <Row label={t(LABELS.hours)}>

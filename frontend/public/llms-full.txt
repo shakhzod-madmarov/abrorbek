@@ -4,8 +4,8 @@
 
 ## 1. Identity, Location & Contact
 
-- **Practitioner:** Abrorbek Usarov Baxtiyor o'g'li (`Dr. Abrorbek Usarov` / `Stomatolog Abrorbek`)
-- **Primary Specialty:** Stomatolog Ortoped va Ortodont (Prosthodontist & Orthodontist)
+- **Practitioner / Google Business Profile:** Abrorbek Usarov Baxtiyor o'g'li (`Dr. Abrorbek Usarov` / `Stomatolog Abrorbek` / `Стоматолог Аброрбек Ташкент`)
+- **Primary Specialties:** Orthodontics, Prosthodontics, Aesthetic Veneers, Dental Implants, Restorative Dentistry, OSSTEM 3D CBCT & Cephalometry, Zoom 4 LED Teeth Whitening (`Stomatolog Ortoped va Ortodont`)
 - **Canonical Website:** [https://dr-abrorbek.uz/](https://dr-abrorbek.uz/) (Uzbek default `/`, Russian `/ru/`, English `/en/`)
 - **Primary Phone (Direct / GBP / Instagram):** `+998 97 646 93 03` (`tel:+998976469303`)
 - **Additional Phone:** `+998 95 338 99 88` (`tel:+998953389988`)

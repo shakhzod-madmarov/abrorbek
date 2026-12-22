@@ -19,9 +19,9 @@ export const PROBLEMS = [
       "Gentle correction of crooked or crowded teeth in Tashkent using braces and clear aligners by Dr. Abrorbek Usarov."
     ),
     keywords: L(
-      "qiyshiq tishlar Toshkent, tish tekislash, breket qo'yish Toshkent, elayner Toshkent, ortodont Toshkent, katta yoshda breket, тишларни текислаш Тошкент, брекет қўйиш",
-      "кривые зубы Ташкент, скученность зубов, выравнивание зубов без брекетов, брекеты цена Ташкент, ортодонт Ташкент, элайнеры Ташкент",
-      "crooked teeth Tashkent, crowded teeth, braces Tashkent, clear aligners Uzbekistan, orthodontist Tashkent"
+      "qiyshiq tishlar Toshkent, tish tekislash, breket qo'yish Toshkent, elayner Toshkent, ortodont Toshkent, katta yoshda breket, Chilonzor ortodont, тишларни текислаш Тошкент, қийшиқ тишлар, брекет қўйиш",
+      "кривые зубы Ташкент, скученность зубов, выравнивание зубов без брекетов, брекеты цена Ташкент, ортодонт Ташкент Чиланзар, элайнеры Ташкент",
+      "crooked teeth Tashkent, crowded teeth alignment, braces Tashkent Uzbekistan, clear aligners Tashkent, adult orthodontist Tashkent"
     ),
     intro: L(
       "Qiyshiq yoki zich joylashgan tishlar nafaqat tabassum estetikasiga ta'sir qiladi, balki tishlar orasini tozalashni qiyinlashtirib, karies va milk yallig'lanishiga sabab bo'ladi. Muammoning darajasiga qarab Toshkentdagi klinikamizda breket yoki shaffof elaynerlar bilan qulay yechim tanlanadi.",
@@ -90,9 +90,9 @@ export const PROBLEMS = [
       "Functional and aesthetic bite correction in Tashkent to prevent tooth wear and TMJ discomfort by Dr. Abrorbek Usarov."
     ),
     keywords: L(
-      "prikus to'g'rilash Toshkent, jag' noto'g'ri, chuqur prikus, ochiq prikus, ortodont Toshkent, ortoped Toshkent, прикус тўғрилаш Тошкент",
-      "неправильный прикус Ташкент, глубокий прикус, открытый прикус, исправление прикуса у взрослых Ташкент, ортодонт Ташкент",
-      "bite correction Tashkent, malocclusion, overbite treatment Uzbekistan, orthodontist Tashkent"
+      "prikus to'g'rilash Toshkent, jag' noto'g'ri, chuqur prikus, ochiq prikus, ortodont Toshkent, ortoped Toshkent, прикус тўғрилаш Тошкент, нотўғри тишлаш",
+      "неправильный прикус Ташкент, глубокий прикус, открытый прикус, перекрёстный прикус, исправление прикуса у взрослых Ташкент, ортодонт Ташкент",
+      "bite correction Tashkent, malocclusion, overbite underbite treatment Uzbekistan, orthodontist Tashkent"
     ),
     intro: L(
       "Noto'g'ri prikus tufayli ba'zi tishlarga ortiqcha yuk tushadi, emal tez yeyiladi, chaynash bo'g'imida chirsillash paydo bo'ladi va yuz simmetriyasi o'zgarishi mumkin. Ortoped va ortodont mutaxassis birgalikda ham chiroyli, ham sog'lom prikus yaratadi.",
@@ -210,9 +210,9 @@ export const PROBLEMS = [
       "Precision repair of chipped teeth and lost fillings in Tashkent under loupes: layered restoration, veneers, or zirconia crowns."
     ),
     keywords: L(
-      "tish sindi nima qilish kerak, old tish sindi Toshkent, tish restavratsiyasi Toshkent, plomba tushdi, sirkon toj, тиш синди Тошкент",
-      "откололся передний зуб что делать Ташкент, скол зуба наращивание цена Ташкент, выпала пломба что делать, реставрация зуба",
-      "chipped tooth repair Tashkent, broken front tooth, composite restoration, zirconia crown"
+      "tish sindi nima qilish kerak, old tish sindi Toshkent, tish restavratsiyasi Toshkent, plomba tushdi, sirkon toj, singan tish narxi, тиш синди Тошкент, пломба тушди",
+      "откололся передний зуб что делать Ташкент, скол зуба наращивание цена Ташкент, выпала пломба что делать, реставрация зуба, сломался зуб",
+      "chipped tooth repair Tashkent, broken front tooth fix, lost filling repair Tashkent, composite restoration, zirconia crown"
     ),
     intro: L(
       "Tish qirrasi uchib ketganda yoki eski plomba tushganda og'riq bo'lmasa ham ochiq dentin tez yemiriladi. Kichik va o'rta sinishlarni bir tashrifda estetik restavratsiya bilan, katta yemirilishlarni esa sirkon toj yoki vinir bilan mustahkam tiklaymiz.",
@@ -450,9 +450,9 @@ export const PROBLEMS = [
       "Causes of sensitivity to cold/hot and biting pain in Tashkent, and when composite restoration or crown protection saves the tooth."
     ),
     keywords: L(
-      "tish sovuqdan og'riydi, tish sezuvchanligi Toshkent, eski plomba ostida og'riq, tishlashda og'riq, karies davolash Toshkent, тиш оғриғи Тошкент",
-      "зуб болит от холодного и сладкого Ташкент, боль при накусывании, скрытый кариес под пломбой, лечение зубов Ташкент",
-      "tooth sensitivity Tashkent, pain when biting, decay under old filling, composite restoration"
+      "tish sovuqdan og'riydi, tish sezuvchanligi Toshkent, eski plomba ostida og'riq, tishlashda og'riq, karies davolash Toshkent, tish og'rig'i qoldirish, тиш оғриғи Тошкент, тиш совуқдан зирқирайди",
+      "зуб болит от холодного и сладкого Ташкент, боль при накусывании, скрытый кариес под пломбой, ноющая боль в зубе, лечение зубов Ташкент",
+      "tooth sensitivity Tashkent, toothache dentist Tashkent, pain when biting, decay under old filling, emergency tooth pain Tashkent"
     ),
     intro: L(
       "Sovuq suv, shirinlik yoki chaynash paytida tishda qisqa zirqirash paydo bo'lishi emalning yupqalashgani, mikroyorilish yoki eski plomba ostida yashirin karies boshlanganidan darak berishi mumkin. Qancha erta murojaat qilinsa, tish nervini saqlab qolgan holda oddiy restavratsiya bilan bitkazish oson bo'ladi.",
@@ -513,9 +513,9 @@ export const PROBLEMS_HUB = {
     "Clinical guidance in Tashkent for crooked teeth, bite issues, gaps, broken teeth, wear, sensitivity, missing teeth, and aging crowns."
   ),
   keywords: L(
-    "qiyshiq tishlar Toshkent, prikus, tish sindi, diastema, tish yeyilishi, tish sezuvchanligi, yo'qolgan tish, eski toj, Dr. Abrorbek Usarov",
-    "кривые зубы Ташкент, прикус, скол зуба, диастема, стираемость зубов, чувствительность зубов, отсутствие зуба, старые коронки",
-    "crooked teeth Tashkent, bite correction, chipped tooth, tooth wear, tooth sensitivity, missing tooth, zirconia crown"
+    "qiyshiq tishlar Toshkent, prikus, tish sindi, diastema, tish yeyilishi, tish sezuvchanligi, yo'qolgan tish, eski toj, tish og'rig'i Toshkent, Dr. Abrorbek Usarov, тиш муаммолари Тошкент",
+    "кривые зубы Ташкент, прикус, скол зуба, диастема, стираемость зубов, чувствительность зубов, отсутствие зуба, старые коронки, болит зуб Ташкент",
+    "crooked teeth Tashkent, bite correction, chipped tooth repair, tooth wear, tooth sensitivity, missing tooth implant, zirconia crown, dentist Tashkent"
   ),
 };
 
