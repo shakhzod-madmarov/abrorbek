@@ -4,7 +4,7 @@ export const DEFAULT_LANG = "uz";
 export const SITE_LASTMOD = "2026-12-22";
 
 export const SEARCH_ENGINES = {
-  googleVerification: "",
+  googleVerification: "uTfH2_Is3IjhBgOw0MRQqdasGgRrvpGDbBRS45nFFww",
   yandexVerification: "",
   bingVerification: "",
   yandexMetrikaId: "",
