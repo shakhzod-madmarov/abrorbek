@@ -36,6 +36,7 @@ export const DOCTOR = {
     srcSet: "/photos/shifokorlar/abrorbek-usarov-400.webp 400w, /photos/shifokorlar/abrorbek-usarov-800.webp 800w",
     width: 800,
     height: 1000,
+    face: "/photos/shifokorlar/abrorbek-usarov-yuz-288.webp",
   },
   role: {
     uz: "Ortoped va Ortodont stomatolog",

@@ -189,9 +189,9 @@ export const ServiceDetail = () => {
       <section className="border-t border-brand-steel/15 bg-white py-12">
         <div className="mx-auto flex max-w-7xl flex-col items-start gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
           <img
-            src={DOCTOR.photo.src}
-            width={160}
-            height={200}
+            src={DOCTOR.photo.face}
+            width={288}
+            height={336}
             alt={`${DOCTOR.fullName} — ${t(DOCTOR.role)}`}
             loading="lazy"
             className="h-28 w-24 shrink-0 rounded-2xl object-cover object-top"
