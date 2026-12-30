@@ -63,9 +63,9 @@ export const DOCTOR = {
         en: "EMU University (Tashkent)",
       },
       degree: {
-        uz: "Magistratura — ortodontiya va ortopedik stomatologiya",
-        ru: "Магистратура — ортодонтия и ортопедическая стоматология",
-        en: "Master's degree (Magistr) — orthodontics & prosthodontics",
+        uz: "Magistratura",
+        ru: "Магистратура",
+        en: "Master's degree (Magistr)",
       },
     },
   ],
@@ -80,7 +80,7 @@ export const DOCTOR = {
     en: "Tashkent-based prosthodontist and orthodontist on Farkhad street (Chilonzor–Uchtepa) with 8+ years experience. TSDI & EMU Master's graduate providing braces, clear aligners, veneers, zirconia crowns, implants, restorations, OSSTEM 3D CBCT & Zoom 4 whitening to European and Japanese standards.",
   },
   bio: {
-    uz: "Usarov Abrorbek Baxtiyor o'g'li (Stomatolog Abrorbek) — Toshkent shahrida 8 yildan ortiq amaliy tajribaga ega ortoped va ortodont stomatolog. Toshkent Davlat Stomatologiya institutini tamomlab, EMU universitetida magistratura (Magistr) bosqichida tahsil olgan. Farhod ko'chasida barcha tuman bemorlarini tinglab, og'riqsiz va qulay yechim beradi.",
+    uz: "Usarov Abrorbek Baxtiyor o'g'li (Stomatolog Abrorbek) — Toshkent shahrida 8 yildan ortiq amaliy tajribaga ega ortoped va ortodont stomatolog. Toshkent Davlat Stomatologiya instituti bitiruvchisi, EMU universiteti magistri. Farhod ko'chasida barcha tuman bemorlarini tinglab, og'riqsiz va qulay yechim beradi.",
     ru: "Усаров Аброрбек Бахтиёр угли (Stomatolog Abrorbek) — стоматолог-ортопед и ортодонт в Ташкенте со стажем более 8 лет. Выпускник ТГСИ и магистр университета EMU. Ведёт приём на улице Фархадской: внимательно выслушивает пациента и подбирает безболезненное решение по стандартам Европы и Японии.",
     en: "Abrorbek Usarov Baxtiyor o'g'li (Stomatolog Abrorbek) is a Tashkent prosthodontist and orthodontist with over 8 years clinical experience. A graduate of TSDI and Master's graduate at EMU University, he sees patients on Farkhad street across Tashkent City for braces, aligners, veneers, crowns, implants, 3D CBCT & Zoom 4 whitening.",
   },

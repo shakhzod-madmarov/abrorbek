@@ -31,7 +31,7 @@ export const SERVICES = [
     overview: {
       uz: "Breket tizimi — har qanday murakkablikdagi prikus buzilishi va tish qiyshiqligini ishonchli to'g'irlash usuli. Toshkentda qabul olib boruvchi ortodont Dr. Abrorbek Usarov (EMU universiteti magistri) davolashni boshlashdan oldin rentgen va raqamli tahlil o'tkazadi: har bir tishning harakat yo'nalishi, davolash muddati va kutilayotgan natija bemorga tushunarli tilda ko'rsatiladi. Yevropa va Yaponiya breketlari tish ildiziga ortiqcha yuk bermasdan barqaror natija beradi.",
       ru: "Брекет-система — надёжный метод исправления прикуса и неровного зубного ряда любой сложности. Врач-ортодонт в Ташкенте Аброрбек Усаров (магистр EMU) перед установкой проводит рентген-диагностику и цифровой расчёт: пациент заранее видит план, этапы и примерные сроки. Европейские и японские системы бережно и предсказуемо перемещают зубы.",
-      en: "Braces reliably correct crowding and complex bite discrepancies at any adult or teen age. In Tashkent, Dr. Abrorbek Usarov (Master's in Orthodontics/Prosthodontics, EMU University) evaluates digital X-rays and arch proportions upfront so you see your exact timeline and expected result before bonding.",
+      en: "Braces reliably correct crowding and complex bite discrepancies at any adult or teen age. In Tashkent, Dr. Abrorbek Usarov (Master's degree, EMU University) evaluates digital X-rays and arch proportions upfront so you see your exact timeline and expected result before bonding.",
     },
     duration: { uz: "45–60 daq (o'rnatish) • 12–18 oy", ru: "45–60 мин (фиксация) • 12–18 мес", en: "45–60 min bonding • 12–18 mo" },
     anesthesia: { uz: "Og'riqsiz, anesteziya talab qilmaydi", ru: "Безболезненно, без анестезии", en: "Painless, no anaesthetic needed" },

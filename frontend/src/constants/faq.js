@@ -20,8 +20,8 @@ export const CLINIC_FAQS = [
       en: "What are the doctor's education, specialty, and experience?",
     },
     answer: {
-      uz: "Usarov Abrorbek Baxtiyor o'g'li 8 yildan ortiq klinik tajribaga ega ortoped va ortodont stomatolog. Toshkent Davlat Stomatologiya institutini tamomlagan, EMU universitetida magistratura (Magistr) bosqichini o'qigan, hamda Ortho Academy va Dental Academy amaliy kurslari sertifikatlariga ega.",
-      ru: "Усаров Аброрбек Бахтиёр угли — стоматолог-ортопед и ортодонт со стажем более 8 лет. Окончил ТГСИ (Ташкент), учился в магистратуре университета EMU, прошёл сертификацию Ortho Academy и Dental Academy.",
+      uz: "Usarov Abrorbek Baxtiyor o'g'li 8 yildan ortiq klinik tajribaga ega ortoped va ortodont stomatolog. Toshkent Davlat Stomatologiya institutini tamomlagan, EMU universiteti magistri, hamda Ortho Academy va Dental Academy amaliy kurslari sertifikatlariga ega.",
+      ru: "Усаров Аброрбек Бахтиёр угли — стоматолог-ортопед и ортодонт со стажем более 8 лет. Окончил ТГСИ (Ташкент), магистр университета EMU, прошёл сертификацию Ortho Academy и Dental Academy.",
       en: "Abrorbek Usarov Baxtiyor o'g'li has over 8 years of experience as a prosthodontist and orthodontist. He graduated from Tashkent State Dental Institute (TSDI), completed Master's studies (Magistr) at EMU University, and holds verified certificates from Ortho Academy and Dental Academy.",
     },
   },
